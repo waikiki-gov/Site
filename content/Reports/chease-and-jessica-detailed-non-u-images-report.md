@@ -6,15 +6,16 @@ Audit of image files referenced on `en/chease-and-jessica-detailed.html` and `hu
 
 | Metric | Count |
 | :--- | ---: |
-| Total content image references (`../images/` and `../generated/`) | 390 (389 unique) |
+| Total content image references (`../images/` and `../generated/`) | 398 (397 unique) |
 | Images ending with `-U` | 5 |
-| **Images NOT ending with `-U`** | **385 (384 unique)** |
+| **Images NOT ending with `-U`** | **393 (392 unique)** |
 | — `images/UniversalUpscaler_*.jpg` (without `-U`) | 9 (8 unique) |
 | — `generated/chease-jessica-detailed/*` (without `-U`) | 370 |
+| — `generated/allami-esemenyek/*` (without `-U`) | 8 |
 | — `generated/waikiki-family-new-scenes/*` (without `-U`) | 6 |
-| Locale parity (`en/` vs `hu/`) | **Mismatch** — `hu/` has 390 (385 non-`-U`, 5 `-U`); `en/` has 2 (2 non-`-U`, 0 `-U`). All `en/` images are a subset of `hu/`. |
+| Locale parity (`en/` vs `hu/`) | **Mismatch** — `hu/` has 398 (393 non-`-U`, 5 `-U`); `en/` has 2 (2 non-`-U`, 0 `-U`). All `en/` images are a subset of `hu/`. |
 
-> **Note on non-content assets:** Both pages also reference UI/branding icons outside content folders: `../icons/logo.svg` (3 `<img>` tags), `../icons/favicon.ico`, and `../icons/logo-blue.png`. All 384 unique non-`-U` content image files listed below exist on disk and none currently have a `-U` counterpart file on disk. Note: 1 file(s) are referenced twice on the page.
+> **Note on non-content assets:** Both pages also reference UI/branding icons outside content folders: `../icons/logo.svg` (3 `<img>` tags), `../icons/favicon.ico`, and `../icons/logo-blue.png`. All 392 unique non-`-U` content image files listed below exist on disk and none currently have a `-U` counterpart file on disk. Note: 1 file(s) are referenced twice on the page.
 
 ## Complete List (Page Order)
 
@@ -70,343 +71,351 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 | 46 | `generated/chease-jessica-detailed/csaladi-pillanat-vasuti-csatlakozas.jpg` | Az Amerikai Unió megalapítása | hu |
 | 47 | `generated/chease-jessica-detailed/chease-jessica-hu-019-1.png` | Az Amerikai Unió megalapítása | hu |
 | 48 | `generated/chease-jessica-detailed/p019-2.png` | Az Amerikai Unió megalapítása | hu |
-| 49 | `generated/chease-jessica-detailed/csaladi-pillanat-utkozteto.jpg` | Tudományos fejlesztések | hu |
-| 50 | `generated/chease-jessica-detailed/p020-1.png` | Tudományos fejlesztések | hu |
-| 51 | `generated/chease-jessica-detailed/p020-2.png` | Tudományos fejlesztések | hu |
-| 52 | `generated/chease-jessica-detailed/csaladi-pillanat-korhazi-eszkoz.jpg` | Állami befektetések | hu |
-| 53 | `generated/chease-jessica-detailed/p021-1.png` | Állami befektetések | hu |
-| 54 | `generated/chease-jessica-detailed/p021-2.png` | Állami befektetések | hu |
-| 55 | `generated/chease-jessica-detailed/csaladi-kronika-allomasmodul.jpg` | Tudományos kutatások 2007-től | hu |
-| 56 | `generated/chease-jessica-detailed/p022-1.png` | Tudományos kutatások 2007-től | hu |
-| 57 | `generated/chease-jessica-detailed/p022-2.png` | Tudományos kutatások 2007-től | hu |
-| 58 | `generated/chease-jessica-detailed/p023-1.png` | Waikiki Űrállomása | hu |
-| 59 | `generated/chease-jessica-detailed/p023-2.png` | Waikiki Űrállomása | hu |
-| 60 | `generated/chease-jessica-detailed/csaladi-pillanat-vetitoszoba.jpg` | Jessica Walker filmszerepei | hu |
-| 61 | `generated/chease-jessica-detailed/p024-1.png` | Jessica Walker filmszerepei | hu |
-| 62 | `generated/chease-jessica-detailed/p024-2.png` | Jessica Walker filmszerepei | hu |
-| 63 | `generated/chease-jessica-detailed/chease-and-jessica-economy-reserve-audit-028.jpg` | Jessica Walker első jegybankelnöki kinevezése | hu |
-| 64 | `generated/chease-jessica-detailed/chease-and-jessica-economy-digital-banking-044.jpg` | Jessica Walker első jegybankelnöki kinevezése | hu |
-| 65 | `generated/chease-jessica-detailed/p025-1.png` | A 2008-as gazdasági válság hatása Waikikin | hu |
-| 66 | `generated/chease-jessica-detailed/p025-2.png` | A 2008-as gazdasági válság hatása Waikikin | hu |
-| 67 | `generated/chease-jessica-detailed/p026-1.png` | A válság kitörése | hu |
-| 68 | `generated/chease-jessica-detailed/p026-2.png` | A válság kitörése | hu |
-| 69 | `generated/chease-jessica-detailed/p027-1-v2.png` | Válságkezelés | hu |
-| 70 | `generated/chease-jessica-detailed/p027-2.png` | Válságkezelés | hu |
-| 71 | `generated/chease-jessica-detailed/chease-and-jessica-economy-small-enterprise-finance-032.jpg` | A waikiki export finanszírozása a 2009-es londoni G20-csúcs után | hu |
-| 72 | `generated/chease-jessica-detailed/chease-and-jessica-diplomacy-sustainable-trade-078.jpg` | A waikiki export finanszírozása a 2009-es londoni G20-csúcs után | hu |
-| 73 | `generated/chease-jessica-detailed/csaladi-pillanat-bankreform.jpg` | Új banktörvény | hu |
-| 74 | `generated/chease-jessica-detailed/p028-1.png` | Új banktörvény | hu |
-| 75 | `generated/chease-jessica-detailed/p028-2.png` | Új banktörvény | hu |
-| 76 | `generated/chease-jessica-detailed/csaladi-pillanat-penzugyi-oktatas.jpg` | Chease és Jessica Nobel-díjat kapnak | hu |
-| 77 | `generated/chease-jessica-detailed/csaladi-kronika-dijatado.jpg` | Chease és Jessica Nobel-díjat kapnak | hu |
-| 78 | `generated/chease-jessica-detailed/chease-jessica-economics-prize-2009.png` | Chease és Jessica Nobel-díjat kapnak | hu |
-| 79 | `generated/chease-jessica-detailed/p029-2.png` | Chease és Jessica Nobel-díjat kapnak | hu |
-| 80 | `generated/chease-jessica-detailed/csaladi-kronika-loire.jpg` | Chease és Jessica magánutazásai | hu |
-| 81 | `generated/chease-jessica-detailed/p030-1.png` | Chease és Jessica magánutazásai | hu |
-| 82 | `generated/chease-jessica-detailed/p030-2.png` | Chease és Jessica magánutazásai | hu |
-| 83 | `generated/chease-jessica-detailed/csaladi-pillanat-manaus.jpg` | Waikiki alapításának 10. évfordulója | hu |
-| 84 | `generated/chease-jessica-detailed/csaladi-kronika-szigetmodell.jpg` | Waikiki alapításának 10. évfordulója | hu |
-| 85 | `generated/chease-jessica-detailed/p031-1.png` | Waikiki alapításának 10. évfordulója | hu |
-| 86 | `generated/chease-jessica-detailed/p031-2.png` | Waikiki alapításának 10. évfordulója | hu |
-| 87 | `generated/chease-jessica-detailed/csaladi-pillanat-uj-villamos.jpg` | Waikiki első évtizede | hu |
-| 88 | `generated/chease-jessica-detailed/csaladi-kronika-varosunnep.jpg` | Waikiki első évtizede | hu |
-| 89 | `generated/chease-jessica-detailed/p032-1.png` | Waikiki első évtizede | hu |
-| 90 | `generated/chease-jessica-detailed/p032-2.png` | Waikiki első évtizede | hu |
-| 91 | `generated/chease-jessica-detailed/csaladi-pillanat-hazateres.jpg` | Chease és Jessica űrutazása | hu |
-| 92 | `generated/chease-jessica-detailed/csaladi-kronika-urallomas.jpg` | Chease és Jessica űrutazása | hu |
-| 93 | `generated/chease-jessica-detailed/p033-1.png` | Chease és Jessica űrutazása | hu |
-| 94 | `generated/chease-jessica-detailed/p033-2.png` | Chease és Jessica űrutazása | hu |
-| 95 | `generated/chease-jessica-detailed/p034-1.png` | Chease és Jessica űrutazása | hu |
-| 96 | `generated/chease-jessica-detailed/p034-2.png` | Chease és Jessica űrutazása | hu |
-| 97 | `generated/chease-jessica-detailed/p035-1.png` | Észak-koreai látogatás | hu |
-| 98 | `generated/chease-jessica-detailed/p035-2.png` | Észak-koreai látogatás | hu |
-| 99 | `generated/chease-jessica-detailed/p036-1.png` | Kormányzati változások 2013-ban | hu |
-| 100 | `generated/chease-jessica-detailed/p036-2.png` | Kormányzati változások 2013-ban | hu |
-| 101 | `generated/chease-jessica-detailed/csaladi-pillanat-addisz-abeba.jpg` | Az Egyesült Afrikai Nemzetek létrejötte | hu |
-| 102 | `generated/chease-jessica-detailed/p037-1.png` | Az Egyesült Afrikai Nemzetek létrejötte | hu |
-| 103 | `generated/chease-jessica-detailed/p037-2.png` | Az Egyesült Afrikai Nemzetek létrejötte | hu |
-| 104 | `generated/chease-jessica-detailed/csaladi-pillanat-kerteszkonyv.jpg` | A Hercegi Palota üvegháza | hu |
-| 105 | `generated/chease-jessica-detailed/csaladi-kronika-csillagvizsgalo.jpg` | A Hercegi Palota üvegháza | hu |
-| 106 | `generated/chease-jessica-detailed/uveghaz-csalad-1.jpg` | A Hercegi Palota üvegháza | hu |
-| 107 | `generated/chease-jessica-detailed/uveghaz-csalad-2.jpg` | A Hercegi Palota üvegháza | hu |
-| 108 | `generated/chease-jessica-detailed/csaladi-pillanat-svedorszag.jpg` | Chease és Jessica magánélete | hu |
-| 109 | `generated/chease-jessica-detailed/csaladi-kronika-emirsegek.jpg` | Chease és Jessica magánélete | hu |
-| 110 | `generated/chease-jessica-detailed/p038-1.png` | Chease és Jessica magánélete | hu |
-| 111 | `generated/chease-jessica-detailed/p038-2.png` | Chease és Jessica magánélete | hu |
-| 112 | `generated/chease-jessica-detailed/csaladi-pillanat-hangstudio.jpg` | Kulturális események Chease és Jessica életében | hu |
-| 113 | `generated/chease-jessica-detailed/csaladi-kronika-villaepites.jpg` | Kulturális események Chease és Jessica életében | hu |
-| 114 | `generated/chease-jessica-detailed/csaladi-kronika-forgatasi-szunet.jpg` | Kulturális események Chease és Jessica életében | hu |
-| 115 | `generated/chease-jessica-detailed/p039-1.png` | Kulturális események Chease és Jessica életében | hu |
-| 116 | `generated/chease-jessica-detailed/p039-2.png` | Kulturális események Chease és Jessica életében | hu |
-| 117 | `generated/chease-jessica-detailed/p040-1.png` | Az életelixír bemutatása | hu |
-| 118 | `generated/chease-jessica-detailed/p040-2.png` | Az életelixír bemutatása | hu |
-| 119 | `generated/chease-jessica-detailed/csaladi-pillanat-elso-ulesrend.jpg` | A kormány átalakulása 2015-ben | hu |
-| 120 | `generated/chease-jessica-detailed/csaladi-kronika-szenatus.jpg` | A kormány átalakulása 2015-ben | hu |
-| 121 | `generated/chease-jessica-detailed/p041-1.png` | A kormány átalakulása 2015-ben | hu |
-| 122 | `generated/chease-jessica-detailed/p041-2-v2.png` | A kormány átalakulása 2015-ben | hu |
-| 123 | `generated/chease-jessica-detailed/csaladi-pillanat-szeminariumi-szunet.jpg` | Chease és Jessica az egyetemi katedrán | hu |
-| 124 | `generated/chease-jessica-detailed/csaladi-kronika-banki-gyakorlat.jpg` | Chease és Jessica az egyetemi katedrán | hu |
-| 125 | `generated/chease-jessica-detailed/szeminarium-csalad-1.jpg` | Chease és Jessica az egyetemi katedrán | hu |
-| 126 | `generated/chease-jessica-detailed/szeminarium-csalad-2.jpg` | Chease és Jessica az egyetemi katedrán | hu |
-| 127 | `generated/chease-jessica-detailed/szeminarium-csalad-3.jpg` | Chease és Jessica az egyetemi katedrán | hu |
-| 128 | `generated/chease-jessica-detailed/chease-and-jessica-policy-watershed-review-071.jpg` | Waikiki partvédelmi tervei a 2015-ös párizsi klímaegyezmény után | hu |
-| 129 | `generated/chease-jessica-detailed/chease-and-jessica-contemporary-policy-coastal-restoration-063.jpg` | Waikiki partvédelmi tervei a 2015-ös párizsi klímaegyezmény után | hu |
-| 130 | `generated/chease-jessica-detailed/udulokulcs-csalad-2.jpg` | Az üdülő kulcsa a januári évértékelőn | hu |
-| 131 | `generated/chease-jessica-detailed/udulokulcs-csalad-3.jpg` | Az üdülő kulcsa a januári évértékelőn | hu |
-| 132 | `generated/chease-jessica-detailed/csaladi-kronika-vilagkiallitas.jpg` | Jelentős események 2016-ban | hu |
-| 133 | `generated/chease-jessica-detailed/p042-1.png` | Jelentős események 2016-ban | hu |
-| 134 | `generated/chease-jessica-detailed/p042-2.png` | Jelentős események 2016-ban | hu |
-| 135 | `generated/chease-jessica-detailed/csaladi-pillanat-muszakvaltas.jpg` | Helyszíni bejárás a kereskedelmi kikötőben | hu |
-| 136 | `generated/chease-jessica-detailed/kikotobejaras-csalad-1.jpg` | Helyszíni bejárás a kereskedelmi kikötőben | hu |
-| 137 | `generated/chease-jessica-detailed/kikotobejaras-csalad-2.jpg` | Helyszíni bejárás a kereskedelmi kikötőben | hu |
-| 138 | `generated/chease-jessica-detailed/kikotobejaras-csalad-3.jpg` | Helyszíni bejárás a kereskedelmi kikötőben | hu |
-| 139 | `generated/chease-jessica-detailed/csaladi-pillanat-hajohid.jpg` | Az MSC Atlantica | hu |
-| 140 | `generated/chease-jessica-detailed/csaladi-kronika-probahajozas.jpg` | Az MSC Atlantica | hu |
-| 141 | `generated/chease-jessica-detailed/p043-1.png` | Az MSC Atlantica | hu |
-| 142 | `generated/chease-jessica-detailed/p043-2.png` | Az MSC Atlantica | hu |
-| 143 | `generated/chease-jessica-detailed/csaladi-kronika-nepszavazas.jpg` | Népszavazás 2016 | hu |
-| 144 | `generated/chease-jessica-detailed/p044-1.png` | Népszavazás 2016 | hu |
-| 145 | `generated/chease-jessica-detailed/nepszavazas-2016-1.jpg` | Népszavazás 2016 | hu |
-| 146 | `generated/chease-jessica-detailed/nepszavazas-2016-1-companion.jpg` | Népszavazás 2016 | hu |
-| 147 | `generated/chease-jessica-detailed/koreai-csucstalalkozo-1.jpg` | Koreai csúcstalálkozó | hu |
-| 148 | `generated/chease-jessica-detailed/koreai-csucstalalkozo-1-companion.jpg` | Koreai csúcstalálkozó | hu |
-| 149 | `generated/chease-jessica-detailed/beruhazasok-elon-muskkal-es-warren-buffettel-1.jpg` | Beruházások Elon Muskkal és Warren Buffettel | hu |
-| 150 | `generated/chease-jessica-detailed/beruhazasok-elon-muskkal-es-warren-buffettel-1-companion.jpg` | Beruházások Elon Muskkal és Warren Buffettel | hu |
-| 151 | `generated/chease-jessica-detailed/beruhazasok-elon-muskkal-es-warren-buffettel-2.jpg` | Beruházások Elon Muskkal és Warren Buffettel | hu |
-| 152 | `generated/chease-jessica-detailed/beruhazasok-elon-muskkal-es-warren-buffettel-2-companion.jpg` | Beruházások Elon Muskkal és Warren Buffettel | hu |
-| 153 | `generated/chease-jessica-detailed/travel-expo-2016-1.jpg` | Travel Expo 2016 | hu |
-| 154 | `generated/chease-jessica-detailed/travel-expo-2016-1-companion.jpg` | Travel Expo 2016 | hu |
-| 155 | `generated/chease-jessica-detailed/csaladi-pillanat-urkabinszimulator.jpg` | Travel Expo 2016 | hu |
-| 156 | `generated/chease-jessica-detailed/csaladi-kronika-utazasiexpo.jpg` | Travel Expo 2016 | hu |
-| 157 | `generated/chease-jessica-detailed/csaladi-pillanat-egyetemi-dij.jpg` | Raimondo Chease | hu |
-| 158 | `generated/chease-jessica-detailed/csaladi-pillanat-hazimozi.jpg` | Angelina Chease | hu |
-| 159 | `generated/chease-jessica-detailed/csaladi-kronika-angelina-tanulmanyai.jpg` | Angelina Chease | hu |
-| 160 | `generated/chease-jessica-detailed/csaladi-pillanat-hangproba.jpg` | Jennifer Chease | hu |
-| 161 | `generated/chease-jessica-detailed/csaladi-kronika-muhely.jpg` | Jennifer Chease | hu |
-| 162 | `generated/chease-jessica-detailed/csaladi-kronika-jennifer-tanc.jpg` | Jennifer Chease | hu |
-| 163 | `generated/chease-jessica-detailed/csaladi-pillanat-miapolis.jpg` | Nagyszabású építkezések | hu |
-| 164 | `generated/chease-jessica-detailed/csaladi-pillanat-miapolis-companion.jpg` | Nagyszabású építkezések | hu |
-| 165 | `generated/chease-jessica-detailed/donald-trump-lett-az-usa-elnoke-1.jpg` | Donald Trump lett az USA elnöke | hu |
-| 166 | `generated/chease-jessica-detailed/donald-trump-lett-az-usa-elnoke-1-companion.jpg` | Donald Trump lett az USA elnöke | hu |
-| 167 | `generated/chease-jessica-detailed/donald-trump-lett-az-usa-elnoke-2.jpg` | Donald Trump lett az USA elnöke | hu |
-| 168 | `images/UniversalUpscaler_9fe47f41-35e7-47af-a629-95933098e163.jpg` | Donald Trump lett az USA elnöke | hu |
-| 169 | `generated/chease-jessica-detailed/donald-trump-intezkedesei-1.jpg` | Donald Trump intézkedései | hu |
-| 170 | `generated/chease-jessica-detailed/donald-trump-intezkedesei-1-companion.jpg` | Donald Trump intézkedései | hu |
-| 171 | `generated/chease-jessica-detailed/klimapolitika-1.jpg` | Klímapolitika | hu |
-| 172 | `generated/chease-jessica-detailed/klimapolitika-1-companion.jpg` | Klímapolitika | hu |
-| 173 | `generated/chease-jessica-detailed/hadaszati-merfoldkovek-2017-ben-1.jpg` | Hadászati mérföldkövek 2017-ben | hu |
-| 174 | `generated/chease-jessica-detailed/hadaszati-merfoldkovek-2017-ben-1-companion.jpg` | Hadászati mérföldkövek 2017-ben | hu |
-| 175 | `generated/chease-jessica-detailed/vedelmi-koltsegvetes-1.jpg` | Védelmi költségvetés | hu |
-| 176 | `generated/chease-jessica-detailed/vedelmi-koltsegvetes-1-companion.jpg` | Védelmi költségvetés | hu |
-| 177 | `generated/chease-jessica-detailed/csaladi-pillanat-esti-beszed.jpg` | Raimondo lett Waikiki diktátora | hu |
-| 178 | `generated/chease-jessica-detailed/csaladi-kronika-eskutetel.jpg` | Raimondo lett Waikiki diktátora | hu |
-| 179 | `generated/chease-jessica-detailed/csaladi-kronika-kinevezes.jpg` | Új kormánytagok kinevezése | hu |
-| 180 | `generated/chease-jessica-detailed/csaladi-pillanat-tolmacsfulke.jpg` | Jessica és Selena első konzuli munkanapja | hu |
-| 181 | `generated/chease-jessica-detailed/csaladi-kronika-protokolliroda.jpg` | Jessica és Selena első konzuli munkanapja | hu |
-| 182 | `generated/chease-jessica-detailed/konzulpar-csalad-1.jpg` | Jessica és Selena első konzuli munkanapja | hu |
-| 183 | `generated/chease-jessica-detailed/konzulpar-csalad-2.jpg` | Jessica és Selena első konzuli munkanapja | hu |
-| 184 | `generated/chease-jessica-detailed/konzulpar-csalad-3.jpg` | Jessica és Selena első konzuli munkanapja | hu |
-| 185 | `generated/chease-jessica-detailed/csaladi-kronika-luxemburg.jpg` | Luxemburgi látogatás | hu |
-| 186 | `generated/chease-jessica-detailed/csaladi-kronika-luxemburg-companion.jpg` | Luxemburgi látogatás | hu |
-| 187 | `generated/chease-jessica-detailed/csaladi-pillanat-egyetemi-muhely.jpg` | Magánegyetemek Waikikin | hu |
-| 188 | `generated/chease-jessica-detailed/csaladi-pillanat-egyetemi-muhely-companion.jpg` | Magánegyetemek Waikikin | hu |
-| 189 | `generated/chease-jessica-detailed/csaladi-kronika-hajogyar.jpg` | Kormányzati beruházások 2017-től | hu |
-| 190 | `generated/chease-jessica-detailed/csaladi-kronika-hajogyar-companion.jpg` | Kormányzati beruházások 2017-től | hu |
-| 191 | `generated/chease-jessica-detailed/csaladi-kronika-alagutterv.jpg` | Alagutak a Karib-tenger alatt | hu |
-| 192 | `generated/chease-jessica-detailed/csaladi-kronika-alagutterv-companion.jpg` | Alagutak a Karib-tenger alatt | hu |
-| 193 | `generated/chease-jessica-detailed/nepszavazas-2017-1.jpg` | Népszavazás 2017 | hu |
-| 194 | `generated/chease-jessica-detailed/nepszavazas-2017-1-companion.jpg` | Népszavazás 2017 | hu |
-| 195 | `generated/chease-jessica-detailed/csaladi-kronika-kereskedelmi-ut.jpg` | Szabadkereskedelmi Egyezmény | hu |
-| 196 | `generated/chease-jessica-detailed/csaladi-pillanat-negy-nap.jpg` | Négynapos munkahét | hu |
-| 197 | `generated/chease-jessica-detailed/csaladi-pillanat-negy-nap-companion.jpg` | Négynapos munkahét | hu |
-| 198 | `generated/chease-jessica-detailed/csaladi-pillanat-allampolgarsag.jpg` | Bevándorlás szigorítása | hu |
-| 199 | `generated/chease-jessica-detailed/csaladi-pillanat-allampolgarsag-companion.jpg` | Bevándorlás szigorítása | hu |
-| 200 | `generated/chease-jessica-detailed/csaladi-kronika-urseta-elott.jpg` | Waikiki űrprogramja 2018-ban | hu |
-| 201 | `generated/chease-jessica-detailed/csaladi-kronika-urseta-elott-companion.jpg` | Waikiki űrprogramja 2018-ban | hu |
-| 202 | `generated/chease-jessica-detailed/csaladi-kronika-urfelvetel.jpg` | A Columbus útja a családi fényképalbumban | hu |
-| 203 | `generated/chease-jessica-detailed/columbus-csalad-1.jpg` | A Columbus útja a családi fényképalbumban | hu |
-| 204 | `generated/chease-jessica-detailed/columbus-csalad-2.jpg` | A Columbus útja a családi fényképalbumban | hu |
-| 205 | `generated/chease-jessica-detailed/csaladi-pillanat-marsjaro.jpg` | Chease Young és Elon Musk űrkutatási együttműködése | hu |
-| 206 | `generated/chease-jessica-detailed/csaladi-pillanat-marsjaro-companion.jpg` | Chease Young és Elon Musk űrkutatási együttműködése | hu |
-| 207 | `generated/chease-jessica-detailed/csaladi-pillanat-tokio-vacsora.jpg` | Ázsiai körutazás | hu |
-| 208 | `generated/chease-jessica-detailed/csaladi-kronika-angkor.jpg` | Ázsiai körutazás | hu |
-| 209 | `generated/chease-jessica-detailed/chease-young-a-vilagkormany-elnoke-lesz-1.jpg` | Chease Young a Világkormány elnöke lesz | hu |
-| 210 | `generated/chease-jessica-detailed/chease-young-a-vilagkormany-elnoke-lesz-1-Y.jpg` | Chease Young a Világkormány elnöke lesz | hu |
-| 211 | `generated/chease-jessica-detailed/csaladi-pillanat-oroksegvedelem.jpg` | Az első Világkormány intézkedései | hu |
-| 212 | `generated/chease-jessica-detailed/csaladi-pillanat-oroksegvedelem-companion.jpg` | Az első Világkormány intézkedései | hu |
-| 213 | `generated/chease-jessica-detailed/csaladi-kronika-tengerterkep.jpg` | Óceáni Partnerségi Charta | hu |
-| 214 | `generated/chease-jessica-detailed/csaladi-kronika-oceanpart.jpg` | Óceáni Partnerségi Charta | hu |
-| 215 | `generated/chease-jessica-detailed/chease-and-jessica-diplomacy-charter-roundtable-086.jpg` | A segélyszállítmányok fogadása az Óceáni Partnerségi Charta keretében | hu |
-| 216 | `generated/chease-jessica-detailed/chease-and-jessica-contemporary-diplomacy-island-forum-082.jpg` | A segélyszállítmányok fogadása az Óceáni Partnerségi Charta keretében | hu |
-| 217 | `generated/chease-jessica-detailed/chease-and-jessica-diplomacy-maritime-cooperation-094.jpg` | A segélyszállítmányok fogadása az Óceáni Partnerségi Charta keretében | hu |
-| 218 | `generated/chease-jessica-detailed/csaladi-pillanat-kibocsatas.jpg` | Gazdaságpolitikai események 2018-ban | hu |
-| 219 | `generated/chease-jessica-detailed/csaladi-pillanat-kibocsatas-companion.jpg` | Gazdaságpolitikai események 2018-ban | hu |
-| 220 | `generated/chease-jessica-detailed/gazdasagpolitikai-esemenyek-2018-ban-1.jpg` | Gazdaságpolitikai események 2018-ban | hu |
-| 221 | `generated/chease-jessica-detailed/gazdasagpolitikai-esemenyek-2018-ban-1-companion.jpg` | Gazdaságpolitikai események 2018-ban | hu |
-| 222 | `generated/chease-jessica-detailed/csaladi-pillanat-szavazas-utan.jpg` | Népszavazás 2018 | hu |
-| 223 | `generated/chease-jessica-detailed/csaladi-pillanat-szavazas-utan-companion.jpg` | Népszavazás 2018 | hu |
-| 224 | `generated/chease-jessica-detailed/nepszavazas-2018-1.jpg` | Népszavazás 2018 | hu |
-| 225 | `generated/chease-jessica-detailed/nepszavazas-2018-1-companion.jpg` | Népszavazás 2018 | hu |
-| 226 | `generated/chease-jessica-detailed/nepszavazas-2018-2.jpg` | Népszavazás 2018 | hu |
-| 227 | `generated/chease-jessica-detailed/nepszavazas-2018-2-companion.jpg` | Népszavazás 2018 | hu |
-| 228 | `generated/chease-jessica-detailed/ujabb-waikiki-cegek-az-urkutatasban-1.jpg` | Újabb waikiki cégek az űrkutatásban | hu |
-| 229 | `generated/chease-jessica-detailed/ujabb-waikiki-cegek-az-urkutatasban-1-companion.jpg` | Újabb waikiki cégek az űrkutatásban | hu |
-| 230 | `generated/chease-jessica-detailed/lockheed-martin-1.jpg` | Lockheed Martin | hu |
-| 231 | `generated/chease-jessica-detailed/lockheed-martin-1-companion.jpg` | Lockheed Martin | hu |
-| 232 | `generated/chease-jessica-detailed/arca-space-1.jpg` | Arca Space | hu |
-| 233 | `generated/chease-jessica-detailed/arca-space-1-companion.jpg` | Arca Space | hu |
-| 234 | `generated/chease-jessica-detailed/rocket-lab-1.jpg` | Rocket Lab | hu |
-| 235 | `generated/chease-jessica-detailed/rocket-lab-1-companion.jpg` | Rocket Lab | hu |
-| 236 | `generated/chease-jessica-detailed/lepesek-a-globalis-felmelegedes-ellen-1.jpg` | Lépések a globális felmelegedés ellen | hu |
-| 237 | `generated/chease-jessica-detailed/lepesek-a-globalis-felmelegedes-ellen-1-companion.jpg` | Lépések a globális felmelegedés ellen | hu |
-| 238 | `generated/chease-jessica-detailed/csaladi-pillanat-gat.jpg` | Kormányzati beruházások 2019-ben | hu |
-| 239 | `generated/chease-jessica-detailed/csaladi-pillanat-gat-companion.jpg` | Kormányzati beruházások 2019-ben | hu |
-| 240 | `generated/chease-jessica-detailed/csaladi-pillanat-villamosmegallo.jpg` | Waikiki fennállásának 20. évfordulója | hu |
-| 241 | `generated/chease-jessica-detailed/csaladi-kronika-evfordulo.jpg` | Waikiki fennállásának 20. évfordulója | hu |
-| 242 | `generated/chease-jessica-detailed/chease-and-jessica-contemporary-diplomacy-ceramics-loan-078.jpg` | A Nemzeti Múzeum műtárgykölcsönzései a huszadik évfordulón | hu |
-| 243 | `generated/chease-jessica-detailed/chease-and-jessica-contemporary-state-conservation-medal-013.jpg` | A Nemzeti Múzeum műtárgykölcsönzései a huszadik évfordulón | hu |
-| 244 | `generated/chease-jessica-detailed/csaladi-kronika-portfoliomakett.jpg` | Angelina első iratcsomója az igazgatótanácsban | hu |
-| 245 | `generated/chease-jessica-detailed/igazgatotanacs-csalad-1.jpg` | Angelina első iratcsomója az igazgatótanácsban | hu |
-| 246 | `generated/chease-jessica-detailed/igazgatotanacs-csalad-2.jpg` | Angelina első iratcsomója az igazgatótanácsban | hu |
-| 247 | `generated/chease-jessica-detailed/igazgatotanacs-csalad-3.jpg` | Angelina első iratcsomója az igazgatótanácsban | hu |
-| 248 | `generated/chease-jessica-detailed/csaladi-pillanat-szarvasgomba.jpg` | Itáliai körút | hu |
-| 249 | `generated/chease-jessica-detailed/csaladi-kronika-velence.jpg` | Itáliai körút | hu |
-| 250 | `generated/chease-jessica-detailed/a-nova-aurelia-kiralyi-operahaz-megnyitoja-1.jpg` | A Nova Aurelia Királyi Operaház megnyitója | hu |
-| 251 | `generated/chease-jessica-detailed/a-nova-aurelia-kiralyi-operahaz-megnyitoja-1-companion.jpg` | A Nova Aurelia Királyi Operaház megnyitója | hu |
-| 252 | `generated/chease-jessica-detailed/uj-politikai-programterv-1.jpg` | Új politikai programterv | hu |
-| 253 | `generated/chease-jessica-detailed/uj-politikai-programterv-1-Y.jpg` | Új politikai programterv | hu |
-| 254 | `generated/chease-jessica-detailed/fokozott-nemzetkozi-szerepvallalas-1.jpg` | Fokozott nemzetközi szerepvállalás | hu |
-| 255 | `generated/chease-jessica-detailed/fokozott-nemzetkozi-szerepvallalas-1-Y.jpg` | Fokozott nemzetközi szerepvállalás | hu |
-| 256 | `generated/chease-jessica-detailed/csaladi-pillanat-legikozlekedes.jpg` | Környezetvédelem | hu |
-| 257 | `generated/chease-jessica-detailed/csaladi-pillanat-legikozlekedes-companion.jpg` | Környezetvédelem | hu |
-| 258 | `generated/chease-jessica-detailed/penzugyi-stabilitas-1.jpg` | Pénzügyi stabilitás | hu |
-| 259 | `generated/chease-jessica-detailed/penzugyi-stabilitas-1-companion.jpg` | Pénzügyi stabilitás | hu |
-| 260 | `generated/chease-jessica-detailed/csaladi-kronika-iskolai-bemutato.jpg` | Csúcsszínvonalú oktatás | hu |
-| 261 | `generated/chease-jessica-detailed/csaladi-kronika-iskolai-bemutato-companion.jpg` | Csúcsszínvonalú oktatás | hu |
-| 262 | `generated/chease-jessica-detailed/koronavirus-jarvany-1.jpg` | Koronavírus járvány | hu |
-| 263 | `generated/chease-jessica-detailed/koronavirus-jarvany-1-companion.jpg` | Koronavírus járvány | hu |
-| 264 | `generated/chease-jessica-detailed/kormanyzati-tamogatasok-es-segitsegnyujtas-1.jpg` | Kormányzati támogatások és segítségnyújtás | hu |
-| 265 | `generated/chease-jessica-detailed/kormanyzati-tamogatasok-es-segitsegnyujtas-1-Y.jpg` | Kormányzati támogatások és segítségnyújtás | hu |
-| 266 | `generated/chease-jessica-detailed/csaladi-kronika-levego-es-erdo.jpg` | Jessica a facsemeték nyomában | hu |
-| 267 | `generated/chease-jessica-detailed/facsemetek-csalad-1.jpg` | Jessica a facsemeték nyomában | hu |
-| 268 | `generated/chease-jessica-detailed/facsemetek-csalad-2.jpg` | Jessica a facsemeték nyomában | hu |
-| 269 | `generated/chease-jessica-detailed/facsemetek-csalad-3.jpg` | Jessica a facsemeték nyomában | hu |
-| 270 | `images/UniversalUpscaler_4a89005a-d976-43ba-8f92-90267adbe8dd.jpg` | Külföldi látogatások | hu |
-| 271 | `generated/chease-jessica-detailed/csaladi-kronika-tokio.jpg` | Külföldi látogatások | hu |
-| 272 | `images/UniversalUpscaler_4a89005a-d976-43ba-8f92-90267adbe8dd.jpg` | Külföldi látogatások | hu |
-| 273 | `images/UniversalUpscaler_0065c363-bc38-4e23-8d11-1e7a57223fa0.jpg` | Külföldi látogatások | hu |
-| 274 | `images/UniversalUpscaler_aa7ec5b0-1267-452e-85ea-2888bf0590a4.jpg` | Külföldi látogatások | hu |
-| 275 | `generated/chease-jessica-detailed/csaladi-kronika-westend.jpg` | Jessica és lányai a Hyde Parkban | hu |
-| 276 | `generated/chease-jessica-detailed/hyde-park-csalad-1.jpg` | Jessica és lányai a Hyde Parkban | hu |
-| 277 | `generated/chease-jessica-detailed/hyde-park-csalad-2.jpg` | Jessica és lányai a Hyde Parkban | hu |
-| 278 | `generated/chease-jessica-detailed/hyde-park-csalad-3.jpg` | Jessica és lányai a Hyde Parkban | hu |
-| 279 | `generated/chease-jessica-detailed/csaladi-kronika-nairobi.jpg` | Chease és Angelina a Szimien-hegységben | hu |
-| 280 | `generated/chease-jessica-detailed/szimien-csalad-1.jpg` | Chease és Angelina a Szimien-hegységben | hu |
-| 281 | `generated/chease-jessica-detailed/szimien-csalad-2.jpg` | Chease és Angelina a Szimien-hegységben | hu |
-| 282 | `generated/chease-jessica-detailed/szimien-csalad-3.jpg` | Chease és Angelina a Szimien-hegységben | hu |
-| 283 | `generated/chease-jessica-detailed/csaladi-kronika-evertekelo.jpg` | State of the Nation 2021 | hu |
-| 284 | `generated/chease-jessica-detailed/csaladi-kronika-evertekelo-companion.jpg` | State of the Nation 2021 | hu |
-| 285 | `generated/chease-jessica-detailed/az-orosz-ukran-haboru-kitorese-1.jpg` | Az orosz-ukrán háború kitörése | hu |
-| 286 | `generated/chease-jessica-detailed/az-orosz-ukran-haboru-kitorese-1-companion.jpg` | Az orosz-ukrán háború kitörése | hu |
-| 287 | `generated/chease-jessica-detailed/waikiki-reakcioja-az-ukrajnai-haborura-1.jpg` | Waikiki reakciója az ukrajnai háborúra | hu |
-| 288 | `generated/chease-jessica-detailed/waikiki-reakcioja-az-ukrajnai-haborura-1-Y.jpg` | Waikiki reakciója az ukrajnai háborúra | hu |
-| 289 | `generated/chease-jessica-detailed/gazdasagpolitika-2022-1.jpg` | Gazdaságpolitika 2022 | hu |
-| 290 | `generated/chease-jessica-detailed/gazdasagpolitika-2022-1-companion.jpg` | Gazdaságpolitika 2022 | hu |
-| 291 | `generated/chease-jessica-detailed/koolajexport-es-uzemanyagarstop-1.jpg` | Kőolajexport és üzemanyagárstop | hu |
-| 292 | `generated/chease-jessica-detailed/koolajexport-es-uzemanyagarstop-1-Y.jpg` | Kőolajexport és üzemanyagárstop | hu |
-| 293 | `generated/chease-jessica-detailed/jegybanki-muveletek-1.jpg` | Jegybanki műveletek | hu |
-| 294 | `generated/chease-jessica-detailed/jegybanki-muveletek-1-companion.jpg` | Jegybanki műveletek | hu |
-| 295 | `generated/chease-jessica-detailed/elelmiszerimport-tamogatas-1.jpg` | Élelmiszerimport támogatás | hu |
-| 296 | `generated/chease-jessica-detailed/elelmiszerimport-tamogatas-1-companion.jpg` | Élelmiszerimport támogatás | hu |
-| 297 | `generated/chease-jessica-detailed/chease-and-jessica-contemporary-diplomacy-maritime-luncheon-090.jpg` | A 2022-es fekete-tengeri gabonamegállapodás és Waikiki élelmiszerimportja | hu |
-| 298 | `generated/chease-jessica-detailed/chease-and-jessica-contemporary-economy-harbor-bond-028.jpg` | A 2022-es fekete-tengeri gabonamegállapodás és Waikiki élelmiszerimportja | hu |
-| 299 | `generated/chease-jessica-detailed/stabil-koltsegvetes-1.jpg` | Stabil költségvetés | hu |
-| 300 | `generated/chease-jessica-detailed/stabil-koltsegvetes-1-companion.jpg` | Stabil költségvetés | hu |
-| 301 | `generated/chease-jessica-detailed/szankciok-oroszorszaggal-szemben-1.jpg` | Szankciók Oroszországgal szemben | hu |
-| 302 | `generated/chease-jessica-detailed/szankciok-oroszorszaggal-szemben-1-Y.jpg` | Szankciók Oroszországgal szemben | hu |
-| 303 | `generated/chease-jessica-detailed/tamogatasok-ukrajnanak-1.jpg` | Támogatások Ukrajnának | hu |
-| 304 | `generated/chease-jessica-detailed/tamogatasok-ukrajnanak-1-companion.jpg` | Támogatások Ukrajnának | hu |
-| 305 | `generated/chease-jessica-detailed/chease-talalkozik-zelenszkijjel-1.jpg` | Chease találkozik Zelenszkijjel | hu |
-| 306 | `generated/chease-jessica-detailed/chease-talalkozik-zelenszkijjel-1-companion.jpg` | Chease találkozik Zelenszkijjel | hu |
-| 307 | `generated/chease-jessica-detailed/made-in-america-2025-program-1.jpg` | Made in America 2025 program | hu |
-| 308 | `generated/chease-jessica-detailed/made-in-america-2025-program-1-companion.jpg` | Made in America 2025 program | hu |
-| 309 | `generated/chease-jessica-detailed/state-of-the-nation-2023-1.jpg` | State of the Nation 2023 | hu |
-| 310 | `generated/chease-jessica-detailed/state-of-the-nation-2023-1-companion.jpg` | State of the Nation 2023 | hu |
-| 311 | `generated/chease-jessica-detailed/egyeb-esemenyek-2023-ban-1.jpg` | Egyéb események 2023-ban | hu |
-| 312 | `generated/chease-jessica-detailed/egyeb-esemenyek-2023-ban-1-companion.jpg` | Egyéb események 2023-ban | hu |
-| 313 | `generated/chease-jessica-detailed/nemzeti-tartalekok-atstrukturalasa-1.jpg` | Nemzeti tartalékok átstrukturálása | hu |
-| 314 | `generated/chease-jessica-detailed/nemzeti-tartalekok-atstrukturalasa-1-companion.jpg` | Nemzeti tartalékok átstrukturálása | hu |
-| 315 | `generated/chease-jessica-detailed/szankciok-kinaval-szemben-1.jpg` | Szankciók Kínával szemben | hu |
-| 316 | `generated/chease-jessica-detailed/szankciok-kinaval-szemben-1-companion.jpg` | Szankciók Kínával szemben | hu |
-| 317 | `generated/chease-jessica-detailed/a-hamas-tamadasa-izrael-ellen-1.jpg` | A Hamas támadása Izrael ellen | hu |
-| 318 | `generated/chease-jessica-detailed/a-hamas-tamadasa-izrael-ellen-1-companion.jpg` | A Hamas támadása Izrael ellen | hu |
-| 319 | `generated/chease-jessica-detailed/waikiki-elso-lepesei-a-nato-fele-1.jpg` | Waikiki első lépései a NATO felé | hu |
-| 320 | `images/UniversalUpscaler_02d11787-a96f-49fc-91a4-0cef7e8a2e31.jpg` | Waikiki első lépései a NATO felé | hu |
-| 321 | `generated/chease-jessica-detailed/csaladi-kronika-forumcsalad.jpg` | Golden Future Forum | hu |
-| 322 | `generated/chease-jessica-detailed/csaladi-kronika-vallalkozok.jpg` | Jennifer példája a családi megnyitón | hu |
-| 323 | `generated/chease-jessica-detailed/forum-csalad-1.jpg` | Jennifer példája a családi megnyitón | hu |
-| 324 | `generated/chease-jessica-detailed/forum-csalad-2.jpg` | Jennifer példája a családi megnyitón | hu |
-| 325 | `generated/chease-jessica-detailed/forum-csalad-3.jpg` | Jennifer példája a családi megnyitón | hu |
-| 326 | `generated/chease-jessica-detailed/csaladi-kronika-argentina.jpg` | Javier Milei beiktatása | hu |
-| 327 | `generated/chease-jessica-detailed/boeing-7107-repulogep-1.jpg` | Boeing 7107 repülőgép | hu |
-| 328 | `images/UniversalUpscaler_0e6a9184-55bf-4fa1-9b5b-240381c1263f.jpg` | Boeing 7107 repülőgép | hu |
-| 329 | `generated/chease-jessica-detailed/csaladi-kronika-aszalyhitel.jpg` | Anya és lánya a Monetáris Tanácsban | hu |
-| 330 | `generated/chease-jessica-detailed/tanacs-csalad-1.jpg` | Anya és lánya a Monetáris Tanácsban | hu |
-| 331 | `generated/chease-jessica-detailed/tanacs-csalad-2.jpg` | Anya és lánya a Monetáris Tanácsban | hu |
-| 332 | `generated/chease-jessica-detailed/tanacs-csalad-3.jpg` | Anya és lánya a Monetáris Tanácsban | hu |
-| 333 | `generated/chease-jessica-detailed/nato-csatlakozasi-targyalasok-1.jpg` | NATO csatlakozási tárgyalások | hu |
-| 334 | `generated/chease-jessica-detailed/nato-csatlakozasi-targyalasok-1-companion.jpg` | NATO csatlakozási tárgyalások | hu |
-| 335 | `generated/chease-jessica-detailed/chease-young-es-donald-trump-a-cpac-international-on-1.jpg` | Chease Young és Donald Trump a CPAC Internationalön | hu |
-| 336 | `generated/chease-jessica-detailed/chease-young-es-donald-trump-a-cpac-international-on-1-companion.jpg` | Chease Young és Donald Trump a CPAC Internationalön | hu |
-| 337 | `generated/chease-jessica-detailed/csaladi-kronika-bazsarozsa.jpg` | Családi vacsora a Palazzo Versacében | hu |
-| 338 | `generated/chease-jessica-detailed/palazzo-csalad-1.jpg` | Családi vacsora a Palazzo Versacében | hu |
-| 339 | `generated/chease-jessica-detailed/palazzo-csalad-2.jpg` | Családi vacsora a Palazzo Versacében | hu |
-| 340 | `generated/chease-jessica-detailed/palazzo-csalad-3.jpg` | Családi vacsora a Palazzo Versacében | hu |
-| 341 | `generated/chease-jessica-detailed/2024-es-kulpolitikai-evertekelo-1.jpg` | 2024-es külpolitikai évértékelő | hu |
-| 342 | `generated/chease-jessica-detailed/2024-es-kulpolitikai-evertekelo-1-companion.jpg` | 2024-es külpolitikai évértékelő | hu |
-| 343 | `generated/chease-jessica-detailed/izraeli-latogatas-1.jpg` | Izraeli látogatás | hu |
-| 344 | `generated/chease-jessica-detailed/izraeli-latogatas-1-companion.jpg` | Izraeli látogatás | hu |
-| 345 | `generated/chease-jessica-detailed/csaladi-kronika-floridai-est.jpg` | Chease és Jessica Mar-a-Lagóba látogatnak | hu |
-| 346 | `generated/chease-jessica-detailed/csaladi-kronika-floridai-est-companion.jpg` | Chease és Jessica Mar-a-Lagóba látogatnak | hu |
-| 347 | `generated/chease-jessica-detailed/a-koolajkitermeles-kornyezethasznalati-dija-1.jpg` | A kőolajkitermelés környezethasználati díja | hu |
-| 348 | `generated/chease-jessica-detailed/a-koolajkitermeles-kornyezethasznalati-dija-1-Y.jpg` | A kőolajkitermelés környezethasználati díja | hu |
-| 349 | `generated/chease-jessica-detailed/targyalasok-ukrajnarol-nova-aureliaban-1.jpg` | Tárgyalások Ukrajnáról Nova Aureliában | hu |
-| 350 | `generated/chease-jessica-detailed/targyalasok-ukrajnarol-nova-aureliaban-1-companion.jpg` | Tárgyalások Ukrajnáról Nova Aureliában | hu |
-| 351 | `generated/chease-jessica-detailed/az-international-credit-bank-felvasarlasa-1.jpg` | Az International Credit Bank felvásárlása | hu |
-| 352 | `generated/chease-jessica-detailed/az-international-credit-bank-felvasarlasa-1-Y.jpg` | Az International Credit Bank felvásárlása | hu |
-| 353 | `generated/chease-jessica-detailed/a-made-in-america-program-beruhazasai-1.jpg` | A Made in America program beruházásai | hu |
-| 354 | `generated/chease-jessica-detailed/a-made-in-america-program-beruhazasai-1-companion.jpg` | A Made in America program beruházásai | hu |
-| 355 | `generated/chease-jessica-detailed/yemen-press-briefing.jpg` | A jemeni légicsapások | hu |
-| 356 | `generated/chease-jessica-detailed/yemen-press-briefing-Y.jpg` | A jemeni légicsapások | hu |
-| 357 | `generated/chease-jessica-detailed/a-hormuzi-szoros-es-a-panama-csatorna-1.jpg` | A Hormuzi-szoros és a Panama-csatorna | hu |
-| 358 | `generated/chease-jessica-detailed/a-hormuzi-szoros-es-a-panama-csatorna-1-Y.jpg` | A Hormuzi-szoros és a Panama-csatorna | hu |
-| 359 | `generated/chease-jessica-detailed/csaladi-kronika-negyedik-julius.jpg` | Családi fénykép a washingtoni ünnepségen | hu |
-| 360 | `generated/chease-jessica-detailed/washingtoni-ebed-csalad-1.jpg` | Családi fénykép a washingtoni ünnepségen | hu |
-| 361 | `generated/chease-jessica-detailed/washingtoni-ebed-csalad-2.jpg` | Családi fénykép a washingtoni ünnepségen | hu |
-| 362 | `generated/chease-jessica-detailed/sajtobeszelgetes-sydney-sweeneyvel-1.jpg` | Sajtóbeszélgetés Sydney Sweeneyvel | hu |
-| 363 | `generated/chease-jessica-detailed/sajtobeszelgetes-sydney-sweeneyvel-1-companion.jpg` | Sajtóbeszélgetés Sydney Sweeneyvel | hu |
-| 364 | `generated/chease-jessica-detailed/ukrajna-elso-kotvenykibocsatasa-waikiki-dollarjaban-1.jpg` | Ukrajna első kötvénykibocsátása Waikiki dollárjában | hu |
-| 365 | `generated/chease-jessica-detailed/ukrajna-elso-kotvenykibocsatasa-waikiki-dollarjaban-1-companion.jpg` | Ukrajna első kötvénykibocsátása Waikiki dollárjában | hu |
-| 366 | `generated/chease-jessica-detailed/chease-es-jessica-davosban-1.jpg` | Chease és Jessica Davosban | hu |
-| 367 | `generated/chease-jessica-detailed/chease-es-jessica-davosban-1-companion.jpg` | Chease és Jessica Davosban | hu |
-| 368 | `generated/chease-jessica-detailed/csaladi-kronika-kertifogadas.jpg` | A vőlegény szülei a Hercegi Palotában | hu |
-| 369 | `generated/chease-jessica-detailed/hercegi-eskuvo-csalad-1.jpg` | A vőlegény szülei a Hercegi Palotában | hu |
-| 370 | `generated/chease-jessica-detailed/hercegi-eskuvo-csalad-3.jpg` | A vőlegény szülei a Hercegi Palotában | hu |
-| 371 | `generated/chease-jessica-detailed/apa-es-fia-a-parlamenti-vita-elott-1.jpg` | Apa és fia a parlamenti vita előtt | hu |
-| 372 | `generated/chease-jessica-detailed/apa-es-fia-a-parlamenti-vita-elott-1-Y.jpg` | Apa és fia a parlamenti vita előtt | hu |
-| 373 | `generated/chease-jessica-detailed/caracas-oil-negotiations.jpg` | A caracasi olajmegállapodás | hu |
-| 374 | `generated/chease-jessica-detailed/caracas-oil-negotiations-companion.jpg` | A caracasi olajmegállapodás | hu |
-| 375 | `generated/chease-jessica-detailed/fuzios-eromu-terve-texasban-1.jpg` | Fúziós erőmű terve Texasban | hu |
-| 376 | `generated/chease-jessica-detailed/fuzios-eromu-terve-texasban-1-companion.jpg` | Fúziós erőmű terve Texasban | hu |
-| 377 | `generated/chease-jessica-detailed/lindsey-graham-bucsuztatasa-1.jpg` | Lindsey Graham búcsúztatása | hu |
-| 378 | `generated/chease-jessica-detailed/lindsey-graham-bucsuztatasa-1-companion.jpg` | Lindsey Graham búcsúztatása | hu |
-| 379 | `generated/waikiki-family-new-scenes/001-lighthouse-relighting.png` | Újra fény gyúlt a kikötő fölött | hu |
-| 380 | `generated/waikiki-family-new-scenes/005-community-mosaic-unveiling-in-a-tiled-underpass.png` | Mozaik az aluljáró falán | hu |
-| 381 | `generated/waikiki-family-new-scenes/009-marathon-finish-at-a-cobbled-waterfront-square.png` | Befutó a kikötőtéren | hu |
-| 382 | `generated/waikiki-family-new-scenes/013-island-choir-rehearsal-in-a-basalt-chapel.png` | Kóruspróba a bazaltkápolnában | hu |
-| 383 | `generated/waikiki-family-new-scenes/017-community-bread-bake-at-a-brick-courtyard-oven.png` | Kenyérsütés az udvari kemencében | hu |
-| 384 | `generated/waikiki-family-new-scenes/021-opening-bell-at-a-youth-rowing-regatta.png` | Harangszó az ifjúsági regattán | hu |
-| 385 | `images/UniversalUpscaler_14c6b937-7f3c-4aa9-aaf7-e06d69d2aa25.jpg` | Harangszó az ifjúsági regattán | hu, en |
+| 49 | `generated/allami-esemenyek/allami-pecset-1.jpg` | Az első állami pecsétnyomó a levéltárba kerül | hu |
+| 50 | `generated/allami-esemenyek/allami-pecset-2.jpg` | Az első állami pecsétnyomó a levéltárba kerül | hu |
+| 51 | `generated/chease-jessica-detailed/csaladi-pillanat-utkozteto.jpg` | Tudományos fejlesztések | hu |
+| 52 | `generated/chease-jessica-detailed/p020-1.png` | Tudományos fejlesztések | hu |
+| 53 | `generated/chease-jessica-detailed/p020-2.png` | Tudományos fejlesztések | hu |
+| 54 | `generated/chease-jessica-detailed/csaladi-pillanat-korhazi-eszkoz.jpg` | Állami befektetések | hu |
+| 55 | `generated/chease-jessica-detailed/p021-1.png` | Állami befektetések | hu |
+| 56 | `generated/chease-jessica-detailed/p021-2.png` | Állami befektetések | hu |
+| 57 | `generated/chease-jessica-detailed/csaladi-kronika-allomasmodul.jpg` | Tudományos kutatások 2007-től | hu |
+| 58 | `generated/chease-jessica-detailed/p022-1.png` | Tudományos kutatások 2007-től | hu |
+| 59 | `generated/chease-jessica-detailed/p022-2.png` | Tudományos kutatások 2007-től | hu |
+| 60 | `generated/chease-jessica-detailed/p023-1.png` | Waikiki Űrállomása | hu |
+| 61 | `generated/chease-jessica-detailed/p023-2.png` | Waikiki Űrállomása | hu |
+| 62 | `generated/chease-jessica-detailed/csaladi-pillanat-vetitoszoba.jpg` | Jessica Walker filmszerepei | hu |
+| 63 | `generated/chease-jessica-detailed/p024-1.png` | Jessica Walker filmszerepei | hu |
+| 64 | `generated/chease-jessica-detailed/p024-2.png` | Jessica Walker filmszerepei | hu |
+| 65 | `generated/chease-jessica-detailed/chease-and-jessica-economy-reserve-audit-028.jpg` | Jessica Walker első jegybankelnöki kinevezése | hu |
+| 66 | `generated/chease-jessica-detailed/chease-and-jessica-economy-digital-banking-044.jpg` | Jessica Walker első jegybankelnöki kinevezése | hu |
+| 67 | `generated/chease-jessica-detailed/p025-1.png` | A 2008-as gazdasági válság hatása Waikikin | hu |
+| 68 | `generated/chease-jessica-detailed/p025-2.png` | A 2008-as gazdasági válság hatása Waikikin | hu |
+| 69 | `generated/chease-jessica-detailed/p026-1.png` | A válság kitörése | hu |
+| 70 | `generated/chease-jessica-detailed/p026-2.png` | A válság kitörése | hu |
+| 71 | `generated/chease-jessica-detailed/p027-1-v2.png` | Válságkezelés | hu |
+| 72 | `generated/chease-jessica-detailed/p027-2.png` | Válságkezelés | hu |
+| 73 | `generated/chease-jessica-detailed/chease-and-jessica-economy-small-enterprise-finance-032.jpg` | A waikiki export finanszírozása a 2009-es londoni G20-csúcs után | hu |
+| 74 | `generated/chease-jessica-detailed/chease-and-jessica-diplomacy-sustainable-trade-078.jpg` | A waikiki export finanszírozása a 2009-es londoni G20-csúcs után | hu |
+| 75 | `generated/chease-jessica-detailed/csaladi-pillanat-bankreform.jpg` | Új banktörvény | hu |
+| 76 | `generated/chease-jessica-detailed/p028-1.png` | Új banktörvény | hu |
+| 77 | `generated/chease-jessica-detailed/p028-2.png` | Új banktörvény | hu |
+| 78 | `generated/chease-jessica-detailed/csaladi-pillanat-penzugyi-oktatas.jpg` | Chease és Jessica Nobel-díjat kapnak | hu |
+| 79 | `generated/chease-jessica-detailed/csaladi-kronika-dijatado.jpg` | Chease és Jessica Nobel-díjat kapnak | hu |
+| 80 | `generated/chease-jessica-detailed/chease-jessica-economics-prize-2009.png` | Chease és Jessica Nobel-díjat kapnak | hu |
+| 81 | `generated/chease-jessica-detailed/p029-2.png` | Chease és Jessica Nobel-díjat kapnak | hu |
+| 82 | `generated/chease-jessica-detailed/csaladi-kronika-loire.jpg` | Chease és Jessica magánutazásai | hu |
+| 83 | `generated/chease-jessica-detailed/p030-1.png` | Chease és Jessica magánutazásai | hu |
+| 84 | `generated/chease-jessica-detailed/p030-2.png` | Chease és Jessica magánutazásai | hu |
+| 85 | `generated/chease-jessica-detailed/csaladi-pillanat-manaus.jpg` | Waikiki alapításának 10. évfordulója | hu |
+| 86 | `generated/chease-jessica-detailed/csaladi-kronika-szigetmodell.jpg` | Waikiki alapításának 10. évfordulója | hu |
+| 87 | `generated/chease-jessica-detailed/p031-1.png` | Waikiki alapításának 10. évfordulója | hu |
+| 88 | `generated/chease-jessica-detailed/p031-2.png` | Waikiki alapításának 10. évfordulója | hu |
+| 89 | `generated/chease-jessica-detailed/csaladi-pillanat-uj-villamos.jpg` | Waikiki első évtizede | hu |
+| 90 | `generated/chease-jessica-detailed/csaladi-kronika-varosunnep.jpg` | Waikiki első évtizede | hu |
+| 91 | `generated/chease-jessica-detailed/p032-1.png` | Waikiki első évtizede | hu |
+| 92 | `generated/chease-jessica-detailed/p032-2.png` | Waikiki első évtizede | hu |
+| 93 | `generated/chease-jessica-detailed/csaladi-pillanat-hazateres.jpg` | Chease és Jessica űrutazása | hu |
+| 94 | `generated/chease-jessica-detailed/csaladi-kronika-urallomas.jpg` | Chease és Jessica űrutazása | hu |
+| 95 | `generated/chease-jessica-detailed/p033-1.png` | Chease és Jessica űrutazása | hu |
+| 96 | `generated/chease-jessica-detailed/p033-2.png` | Chease és Jessica űrutazása | hu |
+| 97 | `generated/chease-jessica-detailed/p034-1.png` | Chease és Jessica űrutazása | hu |
+| 98 | `generated/chease-jessica-detailed/p034-2.png` | Chease és Jessica űrutazása | hu |
+| 99 | `generated/chease-jessica-detailed/p035-1.png` | Észak-koreai látogatás | hu |
+| 100 | `generated/chease-jessica-detailed/p035-2.png` | Észak-koreai látogatás | hu |
+| 101 | `generated/chease-jessica-detailed/p036-1.png` | Kormányzati változások 2013-ban | hu |
+| 102 | `generated/chease-jessica-detailed/p036-2.png` | Kormányzati változások 2013-ban | hu |
+| 103 | `generated/allami-esemenyek/tartomanyi-eskutetel-1.jpg` | A tartományi tisztségviselők eskütétele | hu |
+| 104 | `generated/allami-esemenyek/tartomanyi-eskutetel-2.jpg` | A tartományi tisztségviselők eskütétele | hu |
+| 105 | `generated/chease-jessica-detailed/csaladi-pillanat-addisz-abeba.jpg` | Az Egyesült Afrikai Nemzetek létrejötte | hu |
+| 106 | `generated/chease-jessica-detailed/p037-1.png` | Az Egyesült Afrikai Nemzetek létrejötte | hu |
+| 107 | `generated/chease-jessica-detailed/p037-2.png` | Az Egyesült Afrikai Nemzetek létrejötte | hu |
+| 108 | `generated/chease-jessica-detailed/csaladi-pillanat-kerteszkonyv.jpg` | A Hercegi Palota üvegháza | hu |
+| 109 | `generated/chease-jessica-detailed/csaladi-kronika-csillagvizsgalo.jpg` | A Hercegi Palota üvegháza | hu |
+| 110 | `generated/chease-jessica-detailed/uveghaz-csalad-1.jpg` | A Hercegi Palota üvegháza | hu |
+| 111 | `generated/chease-jessica-detailed/uveghaz-csalad-2.jpg` | A Hercegi Palota üvegháza | hu |
+| 112 | `generated/chease-jessica-detailed/csaladi-pillanat-svedorszag.jpg` | Chease és Jessica magánélete | hu |
+| 113 | `generated/chease-jessica-detailed/csaladi-kronika-emirsegek.jpg` | Chease és Jessica magánélete | hu |
+| 114 | `generated/chease-jessica-detailed/p038-1.png` | Chease és Jessica magánélete | hu |
+| 115 | `generated/chease-jessica-detailed/p038-2.png` | Chease és Jessica magánélete | hu |
+| 116 | `generated/chease-jessica-detailed/csaladi-pillanat-hangstudio.jpg` | Kulturális események Chease és Jessica életében | hu |
+| 117 | `generated/chease-jessica-detailed/csaladi-kronika-villaepites.jpg` | Kulturális események Chease és Jessica életében | hu |
+| 118 | `generated/chease-jessica-detailed/csaladi-kronika-forgatasi-szunet.jpg` | Kulturális események Chease és Jessica életében | hu |
+| 119 | `generated/chease-jessica-detailed/p039-1.png` | Kulturális események Chease és Jessica életében | hu |
+| 120 | `generated/chease-jessica-detailed/p039-2.png` | Kulturális események Chease és Jessica életében | hu |
+| 121 | `generated/chease-jessica-detailed/p040-1.png` | Az életelixír bemutatása | hu |
+| 122 | `generated/chease-jessica-detailed/p040-2.png` | Az életelixír bemutatása | hu |
+| 123 | `generated/chease-jessica-detailed/csaladi-pillanat-elso-ulesrend.jpg` | A kormány átalakulása 2015-ben | hu |
+| 124 | `generated/chease-jessica-detailed/csaladi-kronika-szenatus.jpg` | A kormány átalakulása 2015-ben | hu |
+| 125 | `generated/chease-jessica-detailed/p041-1.png` | A kormány átalakulása 2015-ben | hu |
+| 126 | `generated/chease-jessica-detailed/p041-2-v2.png` | A kormány átalakulása 2015-ben | hu |
+| 127 | `generated/chease-jessica-detailed/csaladi-pillanat-szeminariumi-szunet.jpg` | Chease és Jessica az egyetemi katedrán | hu |
+| 128 | `generated/chease-jessica-detailed/csaladi-kronika-banki-gyakorlat.jpg` | Chease és Jessica az egyetemi katedrán | hu |
+| 129 | `generated/chease-jessica-detailed/szeminarium-csalad-1.jpg` | Chease és Jessica az egyetemi katedrán | hu |
+| 130 | `generated/chease-jessica-detailed/szeminarium-csalad-2.jpg` | Chease és Jessica az egyetemi katedrán | hu |
+| 131 | `generated/chease-jessica-detailed/szeminarium-csalad-3.jpg` | Chease és Jessica az egyetemi katedrán | hu |
+| 132 | `generated/chease-jessica-detailed/chease-and-jessica-policy-watershed-review-071.jpg` | Waikiki partvédelmi tervei a 2015-ös párizsi klímaegyezmény után | hu |
+| 133 | `generated/chease-jessica-detailed/chease-and-jessica-contemporary-policy-coastal-restoration-063.jpg` | Waikiki partvédelmi tervei a 2015-ös párizsi klímaegyezmény után | hu |
+| 134 | `generated/chease-jessica-detailed/udulokulcs-csalad-2.jpg` | Az üdülő kulcsa a januári évértékelőn | hu |
+| 135 | `generated/chease-jessica-detailed/udulokulcs-csalad-3.jpg` | Az üdülő kulcsa a januári évértékelőn | hu |
+| 136 | `generated/chease-jessica-detailed/csaladi-kronika-vilagkiallitas.jpg` | Jelentős események 2016-ban | hu |
+| 137 | `generated/chease-jessica-detailed/p042-1.png` | Jelentős események 2016-ban | hu |
+| 138 | `generated/chease-jessica-detailed/p042-2.png` | Jelentős események 2016-ban | hu |
+| 139 | `generated/chease-jessica-detailed/csaladi-pillanat-muszakvaltas.jpg` | Helyszíni bejárás a kereskedelmi kikötőben | hu |
+| 140 | `generated/chease-jessica-detailed/kikotobejaras-csalad-1.jpg` | Helyszíni bejárás a kereskedelmi kikötőben | hu |
+| 141 | `generated/chease-jessica-detailed/kikotobejaras-csalad-2.jpg` | Helyszíni bejárás a kereskedelmi kikötőben | hu |
+| 142 | `generated/chease-jessica-detailed/kikotobejaras-csalad-3.jpg` | Helyszíni bejárás a kereskedelmi kikötőben | hu |
+| 143 | `generated/chease-jessica-detailed/csaladi-pillanat-hajohid.jpg` | Az MSC Atlantica | hu |
+| 144 | `generated/chease-jessica-detailed/csaladi-kronika-probahajozas.jpg` | Az MSC Atlantica | hu |
+| 145 | `generated/chease-jessica-detailed/p043-1.png` | Az MSC Atlantica | hu |
+| 146 | `generated/chease-jessica-detailed/p043-2.png` | Az MSC Atlantica | hu |
+| 147 | `generated/chease-jessica-detailed/csaladi-kronika-nepszavazas.jpg` | Népszavazás 2016 | hu |
+| 148 | `generated/chease-jessica-detailed/p044-1.png` | Népszavazás 2016 | hu |
+| 149 | `generated/chease-jessica-detailed/nepszavazas-2016-1.jpg` | Népszavazás 2016 | hu |
+| 150 | `generated/chease-jessica-detailed/nepszavazas-2016-1-companion.jpg` | Népszavazás 2016 | hu |
+| 151 | `generated/chease-jessica-detailed/koreai-csucstalalkozo-1.jpg` | Koreai csúcstalálkozó | hu |
+| 152 | `generated/chease-jessica-detailed/koreai-csucstalalkozo-1-companion.jpg` | Koreai csúcstalálkozó | hu |
+| 153 | `generated/chease-jessica-detailed/beruhazasok-elon-muskkal-es-warren-buffettel-1.jpg` | Beruházások Elon Muskkal és Warren Buffettel | hu |
+| 154 | `generated/chease-jessica-detailed/beruhazasok-elon-muskkal-es-warren-buffettel-1-companion.jpg` | Beruházások Elon Muskkal és Warren Buffettel | hu |
+| 155 | `generated/chease-jessica-detailed/beruhazasok-elon-muskkal-es-warren-buffettel-2.jpg` | Beruházások Elon Muskkal és Warren Buffettel | hu |
+| 156 | `generated/chease-jessica-detailed/beruhazasok-elon-muskkal-es-warren-buffettel-2-companion.jpg` | Beruházások Elon Muskkal és Warren Buffettel | hu |
+| 157 | `generated/chease-jessica-detailed/travel-expo-2016-1.jpg` | Travel Expo 2016 | hu |
+| 158 | `generated/chease-jessica-detailed/travel-expo-2016-1-companion.jpg` | Travel Expo 2016 | hu |
+| 159 | `generated/chease-jessica-detailed/csaladi-pillanat-urkabinszimulator.jpg` | Travel Expo 2016 | hu |
+| 160 | `generated/chease-jessica-detailed/csaladi-kronika-utazasiexpo.jpg` | Travel Expo 2016 | hu |
+| 161 | `generated/chease-jessica-detailed/csaladi-pillanat-egyetemi-dij.jpg` | Raimondo Chease | hu |
+| 162 | `generated/chease-jessica-detailed/csaladi-pillanat-hazimozi.jpg` | Angelina Chease | hu |
+| 163 | `generated/chease-jessica-detailed/csaladi-kronika-angelina-tanulmanyai.jpg` | Angelina Chease | hu |
+| 164 | `generated/chease-jessica-detailed/csaladi-pillanat-hangproba.jpg` | Jennifer Chease | hu |
+| 165 | `generated/chease-jessica-detailed/csaladi-kronika-muhely.jpg` | Jennifer Chease | hu |
+| 166 | `generated/chease-jessica-detailed/csaladi-kronika-jennifer-tanc.jpg` | Jennifer Chease | hu |
+| 167 | `generated/chease-jessica-detailed/csaladi-pillanat-miapolis.jpg` | Nagyszabású építkezések | hu |
+| 168 | `generated/chease-jessica-detailed/csaladi-pillanat-miapolis-companion.jpg` | Nagyszabású építkezések | hu |
+| 169 | `generated/chease-jessica-detailed/donald-trump-lett-az-usa-elnoke-1.jpg` | Donald Trump lett az USA elnöke | hu |
+| 170 | `generated/chease-jessica-detailed/donald-trump-lett-az-usa-elnoke-1-companion.jpg` | Donald Trump lett az USA elnöke | hu |
+| 171 | `generated/chease-jessica-detailed/donald-trump-lett-az-usa-elnoke-2.jpg` | Donald Trump lett az USA elnöke | hu |
+| 172 | `images/UniversalUpscaler_9fe47f41-35e7-47af-a629-95933098e163.jpg` | Donald Trump lett az USA elnöke | hu |
+| 173 | `generated/chease-jessica-detailed/donald-trump-intezkedesei-1.jpg` | Donald Trump intézkedései | hu |
+| 174 | `generated/chease-jessica-detailed/donald-trump-intezkedesei-1-companion.jpg` | Donald Trump intézkedései | hu |
+| 175 | `generated/chease-jessica-detailed/klimapolitika-1.jpg` | Klímapolitika | hu |
+| 176 | `generated/chease-jessica-detailed/klimapolitika-1-companion.jpg` | Klímapolitika | hu |
+| 177 | `generated/chease-jessica-detailed/hadaszati-merfoldkovek-2017-ben-1.jpg` | Hadászati mérföldkövek 2017-ben | hu |
+| 178 | `generated/chease-jessica-detailed/hadaszati-merfoldkovek-2017-ben-1-companion.jpg` | Hadászati mérföldkövek 2017-ben | hu |
+| 179 | `generated/chease-jessica-detailed/vedelmi-koltsegvetes-1.jpg` | Védelmi költségvetés | hu |
+| 180 | `generated/chease-jessica-detailed/vedelmi-koltsegvetes-1-companion.jpg` | Védelmi költségvetés | hu |
+| 181 | `generated/chease-jessica-detailed/csaladi-pillanat-esti-beszed.jpg` | Raimondo lett Waikiki diktátora | hu |
+| 182 | `generated/chease-jessica-detailed/csaladi-kronika-eskutetel.jpg` | Raimondo lett Waikiki diktátora | hu |
+| 183 | `generated/chease-jessica-detailed/csaladi-kronika-kinevezes.jpg` | Új kormánytagok kinevezése | hu |
+| 184 | `generated/chease-jessica-detailed/csaladi-pillanat-tolmacsfulke.jpg` | Jessica és Selena első konzuli munkanapja | hu |
+| 185 | `generated/chease-jessica-detailed/csaladi-kronika-protokolliroda.jpg` | Jessica és Selena első konzuli munkanapja | hu |
+| 186 | `generated/chease-jessica-detailed/konzulpar-csalad-1.jpg` | Jessica és Selena első konzuli munkanapja | hu |
+| 187 | `generated/chease-jessica-detailed/konzulpar-csalad-2.jpg` | Jessica és Selena első konzuli munkanapja | hu |
+| 188 | `generated/chease-jessica-detailed/konzulpar-csalad-3.jpg` | Jessica és Selena első konzuli munkanapja | hu |
+| 189 | `generated/chease-jessica-detailed/csaladi-kronika-luxemburg.jpg` | Luxemburgi látogatás | hu |
+| 190 | `generated/chease-jessica-detailed/csaladi-kronika-luxemburg-companion.jpg` | Luxemburgi látogatás | hu |
+| 191 | `generated/chease-jessica-detailed/csaladi-pillanat-egyetemi-muhely.jpg` | Magánegyetemek Waikikin | hu |
+| 192 | `generated/chease-jessica-detailed/csaladi-pillanat-egyetemi-muhely-companion.jpg` | Magánegyetemek Waikikin | hu |
+| 193 | `generated/chease-jessica-detailed/csaladi-kronika-hajogyar.jpg` | Kormányzati beruházások 2017-től | hu |
+| 194 | `generated/chease-jessica-detailed/csaladi-kronika-hajogyar-companion.jpg` | Kormányzati beruházások 2017-től | hu |
+| 195 | `generated/chease-jessica-detailed/csaladi-kronika-alagutterv.jpg` | Alagutak a Karib-tenger alatt | hu |
+| 196 | `generated/chease-jessica-detailed/csaladi-kronika-alagutterv-companion.jpg` | Alagutak a Karib-tenger alatt | hu |
+| 197 | `generated/chease-jessica-detailed/nepszavazas-2017-1.jpg` | Népszavazás 2017 | hu |
+| 198 | `generated/chease-jessica-detailed/nepszavazas-2017-1-companion.jpg` | Népszavazás 2017 | hu |
+| 199 | `generated/allami-esemenyek/megbizolevelek-1.jpg` | Két szigetország nagykövetének fogadása | hu |
+| 200 | `generated/allami-esemenyek/megbizolevelek-2.jpg` | Két szigetország nagykövetének fogadása | hu |
+| 201 | `generated/chease-jessica-detailed/csaladi-kronika-kereskedelmi-ut.jpg` | Szabadkereskedelmi Egyezmény | hu |
+| 202 | `generated/chease-jessica-detailed/csaladi-pillanat-negy-nap.jpg` | Négynapos munkahét | hu |
+| 203 | `generated/chease-jessica-detailed/csaladi-pillanat-negy-nap-companion.jpg` | Négynapos munkahét | hu |
+| 204 | `generated/chease-jessica-detailed/csaladi-pillanat-allampolgarsag.jpg` | Bevándorlás szigorítása | hu |
+| 205 | `generated/chease-jessica-detailed/csaladi-pillanat-allampolgarsag-companion.jpg` | Bevándorlás szigorítása | hu |
+| 206 | `generated/chease-jessica-detailed/csaladi-kronika-urseta-elott.jpg` | Waikiki űrprogramja 2018-ban | hu |
+| 207 | `generated/chease-jessica-detailed/csaladi-kronika-urseta-elott-companion.jpg` | Waikiki űrprogramja 2018-ban | hu |
+| 208 | `generated/chease-jessica-detailed/csaladi-kronika-urfelvetel.jpg` | A Columbus útja a családi fényképalbumban | hu |
+| 209 | `generated/chease-jessica-detailed/columbus-csalad-1.jpg` | A Columbus útja a családi fényképalbumban | hu |
+| 210 | `generated/chease-jessica-detailed/columbus-csalad-2.jpg` | A Columbus útja a családi fényképalbumban | hu |
+| 211 | `generated/chease-jessica-detailed/csaladi-pillanat-marsjaro.jpg` | Chease Young és Elon Musk űrkutatási együttműködése | hu |
+| 212 | `generated/chease-jessica-detailed/csaladi-pillanat-marsjaro-companion.jpg` | Chease Young és Elon Musk űrkutatási együttműködése | hu |
+| 213 | `generated/chease-jessica-detailed/csaladi-pillanat-tokio-vacsora.jpg` | Ázsiai körutazás | hu |
+| 214 | `generated/chease-jessica-detailed/csaladi-kronika-angkor.jpg` | Ázsiai körutazás | hu |
+| 215 | `generated/chease-jessica-detailed/chease-young-a-vilagkormany-elnoke-lesz-1.jpg` | Chease Young a Világkormány elnöke lesz | hu |
+| 216 | `generated/chease-jessica-detailed/chease-young-a-vilagkormany-elnoke-lesz-1-Y.jpg` | Chease Young a Világkormány elnöke lesz | hu |
+| 217 | `generated/chease-jessica-detailed/csaladi-pillanat-oroksegvedelem.jpg` | Az első Világkormány intézkedései | hu |
+| 218 | `generated/chease-jessica-detailed/csaladi-pillanat-oroksegvedelem-companion.jpg` | Az első Világkormány intézkedései | hu |
+| 219 | `generated/chease-jessica-detailed/csaladi-kronika-tengerterkep.jpg` | Óceáni Partnerségi Charta | hu |
+| 220 | `generated/chease-jessica-detailed/csaladi-kronika-oceanpart.jpg` | Óceáni Partnerségi Charta | hu |
+| 221 | `generated/chease-jessica-detailed/chease-and-jessica-diplomacy-charter-roundtable-086.jpg` | A segélyszállítmányok fogadása az Óceáni Partnerségi Charta keretében | hu |
+| 222 | `generated/chease-jessica-detailed/chease-and-jessica-contemporary-diplomacy-island-forum-082.jpg` | A segélyszállítmányok fogadása az Óceáni Partnerségi Charta keretében | hu |
+| 223 | `generated/chease-jessica-detailed/chease-and-jessica-diplomacy-maritime-cooperation-094.jpg` | A segélyszállítmányok fogadása az Óceáni Partnerségi Charta keretében | hu |
+| 224 | `generated/chease-jessica-detailed/csaladi-pillanat-kibocsatas.jpg` | Gazdaságpolitikai események 2018-ban | hu |
+| 225 | `generated/chease-jessica-detailed/csaladi-pillanat-kibocsatas-companion.jpg` | Gazdaságpolitikai események 2018-ban | hu |
+| 226 | `generated/chease-jessica-detailed/gazdasagpolitikai-esemenyek-2018-ban-1.jpg` | Gazdaságpolitikai események 2018-ban | hu |
+| 227 | `generated/chease-jessica-detailed/gazdasagpolitikai-esemenyek-2018-ban-1-companion.jpg` | Gazdaságpolitikai események 2018-ban | hu |
+| 228 | `generated/chease-jessica-detailed/csaladi-pillanat-szavazas-utan.jpg` | Népszavazás 2018 | hu |
+| 229 | `generated/chease-jessica-detailed/csaladi-pillanat-szavazas-utan-companion.jpg` | Népszavazás 2018 | hu |
+| 230 | `generated/chease-jessica-detailed/nepszavazas-2018-1.jpg` | Népszavazás 2018 | hu |
+| 231 | `generated/chease-jessica-detailed/nepszavazas-2018-1-companion.jpg` | Népszavazás 2018 | hu |
+| 232 | `generated/chease-jessica-detailed/nepszavazas-2018-2.jpg` | Népszavazás 2018 | hu |
+| 233 | `generated/chease-jessica-detailed/nepszavazas-2018-2-companion.jpg` | Népszavazás 2018 | hu |
+| 234 | `generated/chease-jessica-detailed/ujabb-waikiki-cegek-az-urkutatasban-1.jpg` | Újabb waikiki cégek az űrkutatásban | hu |
+| 235 | `generated/chease-jessica-detailed/ujabb-waikiki-cegek-az-urkutatasban-1-companion.jpg` | Újabb waikiki cégek az űrkutatásban | hu |
+| 236 | `generated/chease-jessica-detailed/lockheed-martin-1.jpg` | Lockheed Martin | hu |
+| 237 | `generated/chease-jessica-detailed/lockheed-martin-1-companion.jpg` | Lockheed Martin | hu |
+| 238 | `generated/chease-jessica-detailed/arca-space-1.jpg` | Arca Space | hu |
+| 239 | `generated/chease-jessica-detailed/arca-space-1-companion.jpg` | Arca Space | hu |
+| 240 | `generated/chease-jessica-detailed/rocket-lab-1.jpg` | Rocket Lab | hu |
+| 241 | `generated/chease-jessica-detailed/rocket-lab-1-companion.jpg` | Rocket Lab | hu |
+| 242 | `generated/chease-jessica-detailed/lepesek-a-globalis-felmelegedes-ellen-1.jpg` | Lépések a globális felmelegedés ellen | hu |
+| 243 | `generated/chease-jessica-detailed/lepesek-a-globalis-felmelegedes-ellen-1-companion.jpg` | Lépések a globális felmelegedés ellen | hu |
+| 244 | `generated/chease-jessica-detailed/csaladi-pillanat-gat.jpg` | Kormányzati beruházások 2019-ben | hu |
+| 245 | `generated/chease-jessica-detailed/csaladi-pillanat-gat-companion.jpg` | Kormányzati beruházások 2019-ben | hu |
+| 246 | `generated/chease-jessica-detailed/csaladi-pillanat-villamosmegallo.jpg` | Waikiki fennállásának 20. évfordulója | hu |
+| 247 | `generated/chease-jessica-detailed/csaladi-kronika-evfordulo.jpg` | Waikiki fennállásának 20. évfordulója | hu |
+| 248 | `generated/chease-jessica-detailed/chease-and-jessica-contemporary-diplomacy-ceramics-loan-078.jpg` | A Nemzeti Múzeum műtárgykölcsönzései a huszadik évfordulón | hu |
+| 249 | `generated/chease-jessica-detailed/chease-and-jessica-contemporary-state-conservation-medal-013.jpg` | A Nemzeti Múzeum műtárgykölcsönzései a huszadik évfordulón | hu |
+| 250 | `generated/chease-jessica-detailed/csaladi-kronika-portfoliomakett.jpg` | Angelina első iratcsomója az igazgatótanácsban | hu |
+| 251 | `generated/chease-jessica-detailed/igazgatotanacs-csalad-1.jpg` | Angelina első iratcsomója az igazgatótanácsban | hu |
+| 252 | `generated/chease-jessica-detailed/igazgatotanacs-csalad-2.jpg` | Angelina első iratcsomója az igazgatótanácsban | hu |
+| 253 | `generated/chease-jessica-detailed/igazgatotanacs-csalad-3.jpg` | Angelina első iratcsomója az igazgatótanácsban | hu |
+| 254 | `generated/chease-jessica-detailed/csaladi-pillanat-szarvasgomba.jpg` | Itáliai körút | hu |
+| 255 | `generated/chease-jessica-detailed/csaladi-kronika-velence.jpg` | Itáliai körút | hu |
+| 256 | `generated/chease-jessica-detailed/a-nova-aurelia-kiralyi-operahaz-megnyitoja-1.jpg` | A Nova Aurelia Királyi Operaház megnyitója | hu |
+| 257 | `generated/chease-jessica-detailed/a-nova-aurelia-kiralyi-operahaz-megnyitoja-1-companion.jpg` | A Nova Aurelia Királyi Operaház megnyitója | hu |
+| 258 | `generated/chease-jessica-detailed/uj-politikai-programterv-1.jpg` | Új politikai programterv | hu |
+| 259 | `generated/chease-jessica-detailed/uj-politikai-programterv-1-Y.jpg` | Új politikai programterv | hu |
+| 260 | `generated/chease-jessica-detailed/fokozott-nemzetkozi-szerepvallalas-1.jpg` | Fokozott nemzetközi szerepvállalás | hu |
+| 261 | `generated/chease-jessica-detailed/fokozott-nemzetkozi-szerepvallalas-1-Y.jpg` | Fokozott nemzetközi szerepvállalás | hu |
+| 262 | `generated/chease-jessica-detailed/csaladi-pillanat-legikozlekedes.jpg` | Környezetvédelem | hu |
+| 263 | `generated/chease-jessica-detailed/csaladi-pillanat-legikozlekedes-companion.jpg` | Környezetvédelem | hu |
+| 264 | `generated/allami-esemenyek/jegybanki-letet-1.jpg` | A jegybank nyilvános tartalékbemutatója | hu |
+| 265 | `generated/allami-esemenyek/jegybanki-letet-2.jpg` | A jegybank nyilvános tartalékbemutatója | hu |
+| 266 | `generated/chease-jessica-detailed/penzugyi-stabilitas-1.jpg` | Pénzügyi stabilitás | hu |
+| 267 | `generated/chease-jessica-detailed/penzugyi-stabilitas-1-companion.jpg` | Pénzügyi stabilitás | hu |
+| 268 | `generated/chease-jessica-detailed/csaladi-kronika-iskolai-bemutato.jpg` | Csúcsszínvonalú oktatás | hu |
+| 269 | `generated/chease-jessica-detailed/csaladi-kronika-iskolai-bemutato-companion.jpg` | Csúcsszínvonalú oktatás | hu |
+| 270 | `generated/chease-jessica-detailed/koronavirus-jarvany-1.jpg` | Koronavírus járvány | hu |
+| 271 | `generated/chease-jessica-detailed/koronavirus-jarvany-1-companion.jpg` | Koronavírus járvány | hu |
+| 272 | `generated/chease-jessica-detailed/kormanyzati-tamogatasok-es-segitsegnyujtas-1.jpg` | Kormányzati támogatások és segítségnyújtás | hu |
+| 273 | `generated/chease-jessica-detailed/kormanyzati-tamogatasok-es-segitsegnyujtas-1-Y.jpg` | Kormányzati támogatások és segítségnyújtás | hu |
+| 274 | `generated/chease-jessica-detailed/csaladi-kronika-levego-es-erdo.jpg` | Jessica a facsemeték nyomában | hu |
+| 275 | `generated/chease-jessica-detailed/facsemetek-csalad-1.jpg` | Jessica a facsemeték nyomában | hu |
+| 276 | `generated/chease-jessica-detailed/facsemetek-csalad-2.jpg` | Jessica a facsemeték nyomában | hu |
+| 277 | `generated/chease-jessica-detailed/facsemetek-csalad-3.jpg` | Jessica a facsemeték nyomában | hu |
+| 278 | `images/UniversalUpscaler_4a89005a-d976-43ba-8f92-90267adbe8dd.jpg` | Külföldi látogatások | hu |
+| 279 | `generated/chease-jessica-detailed/csaladi-kronika-tokio.jpg` | Külföldi látogatások | hu |
+| 280 | `images/UniversalUpscaler_4a89005a-d976-43ba-8f92-90267adbe8dd.jpg` | Külföldi látogatások | hu |
+| 281 | `images/UniversalUpscaler_0065c363-bc38-4e23-8d11-1e7a57223fa0.jpg` | Külföldi látogatások | hu |
+| 282 | `images/UniversalUpscaler_aa7ec5b0-1267-452e-85ea-2888bf0590a4.jpg` | Külföldi látogatások | hu |
+| 283 | `generated/chease-jessica-detailed/csaladi-kronika-westend.jpg` | Jessica és lányai a Hyde Parkban | hu |
+| 284 | `generated/chease-jessica-detailed/hyde-park-csalad-1.jpg` | Jessica és lányai a Hyde Parkban | hu |
+| 285 | `generated/chease-jessica-detailed/hyde-park-csalad-2.jpg` | Jessica és lányai a Hyde Parkban | hu |
+| 286 | `generated/chease-jessica-detailed/hyde-park-csalad-3.jpg` | Jessica és lányai a Hyde Parkban | hu |
+| 287 | `generated/chease-jessica-detailed/csaladi-kronika-nairobi.jpg` | Chease és Angelina a Szimien-hegységben | hu |
+| 288 | `generated/chease-jessica-detailed/szimien-csalad-1.jpg` | Chease és Angelina a Szimien-hegységben | hu |
+| 289 | `generated/chease-jessica-detailed/szimien-csalad-2.jpg` | Chease és Angelina a Szimien-hegységben | hu |
+| 290 | `generated/chease-jessica-detailed/szimien-csalad-3.jpg` | Chease és Angelina a Szimien-hegységben | hu |
+| 291 | `generated/chease-jessica-detailed/csaladi-kronika-evertekelo.jpg` | State of the Nation 2021 | hu |
+| 292 | `generated/chease-jessica-detailed/csaladi-kronika-evertekelo-companion.jpg` | State of the Nation 2021 | hu |
+| 293 | `generated/chease-jessica-detailed/az-orosz-ukran-haboru-kitorese-1.jpg` | Az orosz-ukrán háború kitörése | hu |
+| 294 | `generated/chease-jessica-detailed/az-orosz-ukran-haboru-kitorese-1-companion.jpg` | Az orosz-ukrán háború kitörése | hu |
+| 295 | `generated/chease-jessica-detailed/waikiki-reakcioja-az-ukrajnai-haborura-1.jpg` | Waikiki reakciója az ukrajnai háborúra | hu |
+| 296 | `generated/chease-jessica-detailed/waikiki-reakcioja-az-ukrajnai-haborura-1-Y.jpg` | Waikiki reakciója az ukrajnai háborúra | hu |
+| 297 | `generated/chease-jessica-detailed/gazdasagpolitika-2022-1.jpg` | Gazdaságpolitika 2022 | hu |
+| 298 | `generated/chease-jessica-detailed/gazdasagpolitika-2022-1-companion.jpg` | Gazdaságpolitika 2022 | hu |
+| 299 | `generated/chease-jessica-detailed/koolajexport-es-uzemanyagarstop-1.jpg` | Kőolajexport és üzemanyagárstop | hu |
+| 300 | `generated/chease-jessica-detailed/koolajexport-es-uzemanyagarstop-1-Y.jpg` | Kőolajexport és üzemanyagárstop | hu |
+| 301 | `generated/chease-jessica-detailed/jegybanki-muveletek-1.jpg` | Jegybanki műveletek | hu |
+| 302 | `generated/chease-jessica-detailed/jegybanki-muveletek-1-companion.jpg` | Jegybanki műveletek | hu |
+| 303 | `generated/chease-jessica-detailed/elelmiszerimport-tamogatas-1.jpg` | Élelmiszerimport támogatás | hu |
+| 304 | `generated/chease-jessica-detailed/elelmiszerimport-tamogatas-1-companion.jpg` | Élelmiszerimport támogatás | hu |
+| 305 | `generated/chease-jessica-detailed/chease-and-jessica-contemporary-diplomacy-maritime-luncheon-090.jpg` | A 2022-es fekete-tengeri gabonamegállapodás és Waikiki élelmiszerimportja | hu |
+| 306 | `generated/chease-jessica-detailed/chease-and-jessica-contemporary-economy-harbor-bond-028.jpg` | A 2022-es fekete-tengeri gabonamegállapodás és Waikiki élelmiszerimportja | hu |
+| 307 | `generated/chease-jessica-detailed/stabil-koltsegvetes-1.jpg` | Stabil költségvetés | hu |
+| 308 | `generated/chease-jessica-detailed/stabil-koltsegvetes-1-companion.jpg` | Stabil költségvetés | hu |
+| 309 | `generated/chease-jessica-detailed/szankciok-oroszorszaggal-szemben-1.jpg` | Szankciók Oroszországgal szemben | hu |
+| 310 | `generated/chease-jessica-detailed/szankciok-oroszorszaggal-szemben-1-Y.jpg` | Szankciók Oroszországgal szemben | hu |
+| 311 | `generated/chease-jessica-detailed/tamogatasok-ukrajnanak-1.jpg` | Támogatások Ukrajnának | hu |
+| 312 | `generated/chease-jessica-detailed/tamogatasok-ukrajnanak-1-companion.jpg` | Támogatások Ukrajnának | hu |
+| 313 | `generated/chease-jessica-detailed/chease-talalkozik-zelenszkijjel-1.jpg` | Chease találkozik Zelenszkijjel | hu |
+| 314 | `generated/chease-jessica-detailed/chease-talalkozik-zelenszkijjel-1-companion.jpg` | Chease találkozik Zelenszkijjel | hu |
+| 315 | `generated/chease-jessica-detailed/made-in-america-2025-program-1.jpg` | Made in America 2025 program | hu |
+| 316 | `generated/chease-jessica-detailed/made-in-america-2025-program-1-companion.jpg` | Made in America 2025 program | hu |
+| 317 | `generated/chease-jessica-detailed/state-of-the-nation-2023-1.jpg` | State of the Nation 2023 | hu |
+| 318 | `generated/chease-jessica-detailed/state-of-the-nation-2023-1-companion.jpg` | State of the Nation 2023 | hu |
+| 319 | `generated/chease-jessica-detailed/egyeb-esemenyek-2023-ban-1.jpg` | Egyéb események 2023-ban | hu |
+| 320 | `generated/chease-jessica-detailed/egyeb-esemenyek-2023-ban-1-companion.jpg` | Egyéb események 2023-ban | hu |
+| 321 | `generated/chease-jessica-detailed/nemzeti-tartalekok-atstrukturalasa-1.jpg` | Nemzeti tartalékok átstrukturálása | hu |
+| 322 | `generated/chease-jessica-detailed/nemzeti-tartalekok-atstrukturalasa-1-companion.jpg` | Nemzeti tartalékok átstrukturálása | hu |
+| 323 | `generated/chease-jessica-detailed/szankciok-kinaval-szemben-1.jpg` | Szankciók Kínával szemben | hu |
+| 324 | `generated/chease-jessica-detailed/szankciok-kinaval-szemben-1-companion.jpg` | Szankciók Kínával szemben | hu |
+| 325 | `generated/chease-jessica-detailed/a-hamas-tamadasa-izrael-ellen-1.jpg` | A Hamas támadása Izrael ellen | hu |
+| 326 | `generated/chease-jessica-detailed/a-hamas-tamadasa-izrael-ellen-1-companion.jpg` | A Hamas támadása Izrael ellen | hu |
+| 327 | `generated/chease-jessica-detailed/waikiki-elso-lepesei-a-nato-fele-1.jpg` | Waikiki első lépései a NATO felé | hu |
+| 328 | `images/UniversalUpscaler_02d11787-a96f-49fc-91a4-0cef7e8a2e31.jpg` | Waikiki első lépései a NATO felé | hu |
+| 329 | `generated/chease-jessica-detailed/csaladi-kronika-forumcsalad.jpg` | Golden Future Forum | hu |
+| 330 | `generated/chease-jessica-detailed/csaladi-kronika-vallalkozok.jpg` | Jennifer példája a családi megnyitón | hu |
+| 331 | `generated/chease-jessica-detailed/forum-csalad-1.jpg` | Jennifer példája a családi megnyitón | hu |
+| 332 | `generated/chease-jessica-detailed/forum-csalad-2.jpg` | Jennifer példája a családi megnyitón | hu |
+| 333 | `generated/chease-jessica-detailed/forum-csalad-3.jpg` | Jennifer példája a családi megnyitón | hu |
+| 334 | `generated/chease-jessica-detailed/csaladi-kronika-argentina.jpg` | Javier Milei beiktatása | hu |
+| 335 | `generated/chease-jessica-detailed/boeing-7107-repulogep-1.jpg` | Boeing 7107 repülőgép | hu |
+| 336 | `images/UniversalUpscaler_0e6a9184-55bf-4fa1-9b5b-240381c1263f.jpg` | Boeing 7107 repülőgép | hu |
+| 337 | `generated/chease-jessica-detailed/csaladi-kronika-aszalyhitel.jpg` | Anya és lánya a Monetáris Tanácsban | hu |
+| 338 | `generated/chease-jessica-detailed/tanacs-csalad-1.jpg` | Anya és lánya a Monetáris Tanácsban | hu |
+| 339 | `generated/chease-jessica-detailed/tanacs-csalad-2.jpg` | Anya és lánya a Monetáris Tanácsban | hu |
+| 340 | `generated/chease-jessica-detailed/tanacs-csalad-3.jpg` | Anya és lánya a Monetáris Tanácsban | hu |
+| 341 | `generated/chease-jessica-detailed/nato-csatlakozasi-targyalasok-1.jpg` | NATO csatlakozási tárgyalások | hu |
+| 342 | `generated/chease-jessica-detailed/nato-csatlakozasi-targyalasok-1-companion.jpg` | NATO csatlakozási tárgyalások | hu |
+| 343 | `generated/chease-jessica-detailed/chease-young-es-donald-trump-a-cpac-international-on-1.jpg` | Chease Young és Donald Trump a CPAC Internationalön | hu |
+| 344 | `generated/chease-jessica-detailed/chease-young-es-donald-trump-a-cpac-international-on-1-companion.jpg` | Chease Young és Donald Trump a CPAC Internationalön | hu |
+| 345 | `generated/chease-jessica-detailed/csaladi-kronika-bazsarozsa.jpg` | Családi vacsora a Palazzo Versacében | hu |
+| 346 | `generated/chease-jessica-detailed/palazzo-csalad-1.jpg` | Családi vacsora a Palazzo Versacében | hu |
+| 347 | `generated/chease-jessica-detailed/palazzo-csalad-2.jpg` | Családi vacsora a Palazzo Versacében | hu |
+| 348 | `generated/chease-jessica-detailed/palazzo-csalad-3.jpg` | Családi vacsora a Palazzo Versacében | hu |
+| 349 | `generated/chease-jessica-detailed/2024-es-kulpolitikai-evertekelo-1.jpg` | 2024-es külpolitikai évértékelő | hu |
+| 350 | `generated/chease-jessica-detailed/2024-es-kulpolitikai-evertekelo-1-companion.jpg` | 2024-es külpolitikai évértékelő | hu |
+| 351 | `generated/chease-jessica-detailed/izraeli-latogatas-1.jpg` | Izraeli látogatás | hu |
+| 352 | `generated/chease-jessica-detailed/izraeli-latogatas-1-companion.jpg` | Izraeli látogatás | hu |
+| 353 | `generated/chease-jessica-detailed/csaladi-kronika-floridai-est.jpg` | Chease és Jessica Mar-a-Lagóba látogatnak | hu |
+| 354 | `generated/chease-jessica-detailed/csaladi-kronika-floridai-est-companion.jpg` | Chease és Jessica Mar-a-Lagóba látogatnak | hu |
+| 355 | `generated/chease-jessica-detailed/a-koolajkitermeles-kornyezethasznalati-dija-1.jpg` | A kőolajkitermelés környezethasználati díja | hu |
+| 356 | `generated/chease-jessica-detailed/a-koolajkitermeles-kornyezethasznalati-dija-1-Y.jpg` | A kőolajkitermelés környezethasználati díja | hu |
+| 357 | `generated/chease-jessica-detailed/targyalasok-ukrajnarol-nova-aureliaban-1.jpg` | Tárgyalások Ukrajnáról Nova Aureliában | hu |
+| 358 | `generated/chease-jessica-detailed/targyalasok-ukrajnarol-nova-aureliaban-1-companion.jpg` | Tárgyalások Ukrajnáról Nova Aureliában | hu |
+| 359 | `generated/chease-jessica-detailed/az-international-credit-bank-felvasarlasa-1.jpg` | Az International Credit Bank felvásárlása | hu |
+| 360 | `generated/chease-jessica-detailed/az-international-credit-bank-felvasarlasa-1-Y.jpg` | Az International Credit Bank felvásárlása | hu |
+| 361 | `generated/chease-jessica-detailed/a-made-in-america-program-beruhazasai-1.jpg` | A Made in America program beruházásai | hu |
+| 362 | `generated/chease-jessica-detailed/a-made-in-america-program-beruhazasai-1-companion.jpg` | A Made in America program beruházásai | hu |
+| 363 | `generated/chease-jessica-detailed/yemen-press-briefing.jpg` | A jemeni légicsapások | hu |
+| 364 | `generated/chease-jessica-detailed/yemen-press-briefing-Y.jpg` | A jemeni légicsapások | hu |
+| 365 | `generated/chease-jessica-detailed/a-hormuzi-szoros-es-a-panama-csatorna-1.jpg` | A Hormuzi-szoros és a Panama-csatorna | hu |
+| 366 | `generated/chease-jessica-detailed/a-hormuzi-szoros-es-a-panama-csatorna-1-Y.jpg` | A Hormuzi-szoros és a Panama-csatorna | hu |
+| 367 | `generated/chease-jessica-detailed/csaladi-kronika-negyedik-julius.jpg` | Családi fénykép a washingtoni ünnepségen | hu |
+| 368 | `generated/chease-jessica-detailed/washingtoni-ebed-csalad-1.jpg` | Családi fénykép a washingtoni ünnepségen | hu |
+| 369 | `generated/chease-jessica-detailed/washingtoni-ebed-csalad-2.jpg` | Családi fénykép a washingtoni ünnepségen | hu |
+| 370 | `generated/chease-jessica-detailed/sajtobeszelgetes-sydney-sweeneyvel-1.jpg` | Sajtóbeszélgetés Sydney Sweeneyvel | hu |
+| 371 | `generated/chease-jessica-detailed/sajtobeszelgetes-sydney-sweeneyvel-1-companion.jpg` | Sajtóbeszélgetés Sydney Sweeneyvel | hu |
+| 372 | `generated/chease-jessica-detailed/ukrajna-elso-kotvenykibocsatasa-waikiki-dollarjaban-1.jpg` | Ukrajna első kötvénykibocsátása Waikiki dollárjában | hu |
+| 373 | `generated/chease-jessica-detailed/ukrajna-elso-kotvenykibocsatasa-waikiki-dollarjaban-1-companion.jpg` | Ukrajna első kötvénykibocsátása Waikiki dollárjában | hu |
+| 374 | `generated/chease-jessica-detailed/chease-es-jessica-davosban-1.jpg` | Chease és Jessica Davosban | hu |
+| 375 | `generated/chease-jessica-detailed/chease-es-jessica-davosban-1-companion.jpg` | Chease és Jessica Davosban | hu |
+| 376 | `generated/chease-jessica-detailed/csaladi-kronika-kertifogadas.jpg` | A vőlegény szülei a Hercegi Palotában | hu |
+| 377 | `generated/chease-jessica-detailed/hercegi-eskuvo-csalad-1.jpg` | A vőlegény szülei a Hercegi Palotában | hu |
+| 378 | `generated/chease-jessica-detailed/hercegi-eskuvo-csalad-3.jpg` | A vőlegény szülei a Hercegi Palotában | hu |
+| 379 | `generated/chease-jessica-detailed/apa-es-fia-a-parlamenti-vita-elott-1.jpg` | Apa és fia a parlamenti vita előtt | hu |
+| 380 | `generated/chease-jessica-detailed/apa-es-fia-a-parlamenti-vita-elott-1-Y.jpg` | Apa és fia a parlamenti vita előtt | hu |
+| 381 | `generated/chease-jessica-detailed/caracas-oil-negotiations.jpg` | A caracasi olajmegállapodás | hu |
+| 382 | `generated/chease-jessica-detailed/caracas-oil-negotiations-companion.jpg` | A caracasi olajmegállapodás | hu |
+| 383 | `generated/chease-jessica-detailed/fuzios-eromu-terve-texasban-1.jpg` | Fúziós erőmű terve Texasban | hu |
+| 384 | `generated/chease-jessica-detailed/fuzios-eromu-terve-texasban-1-companion.jpg` | Fúziós erőmű terve Texasban | hu |
+| 385 | `generated/chease-jessica-detailed/lindsey-graham-bucsuztatasa-1.jpg` | Lindsey Graham búcsúztatása | hu |
+| 386 | `generated/chease-jessica-detailed/lindsey-graham-bucsuztatasa-1-companion.jpg` | Lindsey Graham búcsúztatása | hu |
+| 387 | `generated/waikiki-family-new-scenes/001-lighthouse-relighting.png` | Újra fény gyúlt a kikötő fölött | hu |
+| 388 | `generated/waikiki-family-new-scenes/005-community-mosaic-unveiling-in-a-tiled-underpass.png` | Mozaik az aluljáró falán | hu |
+| 389 | `generated/waikiki-family-new-scenes/009-marathon-finish-at-a-cobbled-waterfront-square.png` | Befutó a kikötőtéren | hu |
+| 390 | `generated/waikiki-family-new-scenes/013-island-choir-rehearsal-in-a-basalt-chapel.png` | Kóruspróba a bazaltkápolnában | hu |
+| 391 | `generated/waikiki-family-new-scenes/017-community-bread-bake-at-a-brick-courtyard-oven.png` | Kenyérsütés az udvari kemencében | hu |
+| 392 | `generated/waikiki-family-new-scenes/021-opening-bell-at-a-youth-rowing-regatta.png` | Harangszó az ifjúsági regattán | hu |
+| 393 | `images/UniversalUpscaler_14c6b937-7f3c-4aa9-aaf7-e06d69d2aa25.jpg` | Harangszó az ifjúsági regattán | hu, en |
 
 ## Breakdown by Filename Pattern
 
@@ -793,6 +802,17 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 - `generated/chease-jessica-detailed/fuzios-eromu-terve-texasban-1-companion.jpg`
 - `generated/chease-jessica-detailed/lindsey-graham-bucsuztatasa-1.jpg`
 - `generated/chease-jessica-detailed/lindsey-graham-bucsuztatasa-1-companion.jpg`
+
+### `generated/allami-esemenyek/*` without `-U` (8 files)
+
+- `generated/allami-esemenyek/allami-pecset-1.jpg`
+- `generated/allami-esemenyek/allami-pecset-2.jpg`
+- `generated/allami-esemenyek/tartomanyi-eskutetel-1.jpg`
+- `generated/allami-esemenyek/tartomanyi-eskutetel-2.jpg`
+- `generated/allami-esemenyek/megbizolevelek-1.jpg`
+- `generated/allami-esemenyek/megbizolevelek-2.jpg`
+- `generated/allami-esemenyek/jegybanki-letet-1.jpg`
+- `generated/allami-esemenyek/jegybanki-letet-2.jpg`
 
 ### `generated/waikiki-family-new-scenes/*` without `-U` (6 files)
 
