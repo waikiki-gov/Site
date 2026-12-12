@@ -6,17 +6,18 @@ Audit of image files referenced on `en/jennifer-and-tyler-detailed.html` and `hu
 
 | Metric | Count |
 | :--- | ---: |
-| Total content image references (`../images/` and `../generated/`) | 96 (92 unique) |
+| Total content image references (`../images/` and `../generated/`) | 104 (100 unique) |
 | Images ending with `-U` | 2 |
-| **Images NOT ending with `-U`** | **94 (90 unique)** |
+| **Images NOT ending with `-U`** | **102 (98 unique)** |
 | — `images/UniversalUpscaler_*.jpg` (without `-U`) | 2 |
 | — `images/` other filenames (without `-U`) | 2 |
 | — `generated/jennifer-tyler-detailed/*` (without `-U`) | 78 (74 unique) |
 | — `generated/allami-esemenyek/*` (without `-U`) | 8 |
+| — `generated/kulugyi-esemenyek/*` (without `-U`) | 8 |
 | — `generated/waikiki-family-new-scenes/*` (without `-U`) | 4 |
-| Locale parity (`en/` vs `hu/`) | **Mismatch** — `hu/` has 96 (94 non-`-U`, 2 `-U`); `en/` has 2 (2 non-`-U`, 0 `-U`). All `en/` images are a subset of `hu/`. |
+| Locale parity (`en/` vs `hu/`) | **Mismatch** — `hu/` has 104 (102 non-`-U`, 2 `-U`); `en/` has 2 (2 non-`-U`, 0 `-U`). All `en/` images are a subset of `hu/`. |
 
-> **Note on non-content assets:** Both pages also reference UI/branding icons outside content folders: `../icons/logo.svg` (3 `<img>` tags), `../icons/favicon.ico`, and `../icons/logo-blue.png`. All 90 unique non-`-U` content image files listed below exist on disk and none currently have a `-U` counterpart file on disk. Note: 4 file(s) are referenced twice on the page.
+> **Note on non-content assets:** Both pages also reference UI/branding icons outside content folders: `../icons/logo.svg` (3 `<img>` tags), `../icons/favicon.ico`, and `../icons/logo-blue.png`. All 98 unique non-`-U` content image files listed below exist on disk and none currently have a `-U` counterpart file on disk. Note: 4 file(s) are referenced twice on the page.
 
 ## Complete List (Page Order)
 
@@ -101,23 +102,31 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 | 75 | `generated/jennifer-tyler-detailed/jennifer-and-tyler-contemporary-policy-neighbourhood-care-027.jpg` | Nemzetbiztonsági ellátási gyakorlat a gyógyszerraktárban | hu |
 | 76 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f181e80-2b94-6c90-8df2-8caaf6eccd91.jpg` | Pohárköszöntő Angelina esküvőjén | hu |
 | 77 | `generated/jennifer-tyler-detailed/jennifer-tyler-roma.jpg` | Egy este Rómában | hu, en |
-| 78 | `images/UniversalUpscaler_87e18912-5c93-406d-9da8-d9c729acdbea.jpg` | Hazatérés Nova Aureliába | hu |
-| 79 | `generated/jennifer-tyler-detailed/jennifer-tyler-private-hero.jpg` | Hazatérés Nova Aureliába | hu |
-| 80 | `generated/jennifer-tyler-detailed/jennifer-and-tyler-economy-reserve-audit-004.jpg` | Az AUREX aranyfedezetének bemutatása az exportőröknek | hu |
-| 81 | `generated/jennifer-tyler-detailed/jennifer-and-tyler-economy-digital-banking-020.jpg` | Az AUREX aranyfedezetének bemutatása az exportőröknek | hu |
-| 82 | `generated/jennifer-tyler-detailed/jennifer-and-tyler-diplomacy-maritime-cooperation-070.jpg` | Nemzetbiztonsági gyakorlat a hamis kikötői riasztások felismerésére | hu |
-| 83 | `generated/jennifer-tyler-detailed/jennifer-and-tyler-state-provincial-delegations-085.jpg` | Nemzetbiztonsági gyakorlat a hamis kikötői riasztások felismerésére | hu |
-| 84 | `generated/jennifer-tyler-detailed/jennifer-and-tyler-contemporary-state-speaker-reception-077.jpg` | Nyílt forrású hírszerzési jelentés a szenátus előtt | hu |
-| 85 | `generated/jennifer-tyler-detailed/jennifer-and-tyler-economy-harbor-investment-100.jpg` | Nyílt forrású hírszerzési jelentés a szenátus előtt | hu |
-| 86 | `generated/allami-esemenyek/szenatusi-iratmegorzes-1.jpg` | Feloldott minősítésű hírszerzési jelentések a szenátusi irattárban | hu |
-| 87 | `generated/allami-esemenyek/szenatusi-iratmegorzes-2.jpg` | Feloldott minősítésű hírszerzési jelentések a szenátusi irattárban | hu |
-| 88 | `generated/jennifer-tyler-detailed/jennifer-and-tyler-contemporary-diplomacy-maritime-luncheon-066.jpg` | A grönlandi kikötők polgári használata az észak-atlanti tárgyalásokon | hu |
-| 89 | `generated/jennifer-tyler-detailed/jennifer-and-tyler-economy-harbor-investment-100.jpg` | A grönlandi kikötők polgári használata az észak-atlanti tárgyalásokon | hu |
-| 90 | `generated/waikiki-family-new-scenes/004-orchard-harvest-fair-weighing-a-giant-breadfruit.png` | Kenyérgyümölcs a mérlegen | hu |
-| 91 | `generated/waikiki-family-new-scenes/008-school-ceramics-firing-day-outside-a-hillside-kiln.png` | Iskolai kerámiák a domboldali kemencénél | hu |
-| 92 | `generated/waikiki-family-new-scenes/012-children-s-book-fair-inside-a-mobile-library-bus.png` | Gyerekkönyvek a könyvtárbuszon | hu |
-| 93 | `generated/waikiki-family-new-scenes/020-first-night-of-a-shadow-puppet-theatre.png` | Az árnyjáték első estéje | hu |
-| 94 | `generated/jennifer-tyler-detailed/jennifer-tyler-gallery-hero.jpg` | Az árnyjáték első estéje | hu, en |
+| 78 | `generated/kulugyi-esemenyek/divatlicenc-1.jpg` | Szenegáli tervezők és a waikiki divatházak licencmegállapodása | hu |
+| 79 | `generated/kulugyi-esemenyek/divatlicenc-2.jpg` | Szenegáli tervezők és a waikiki divatházak licencmegállapodása | hu |
+| 80 | `images/UniversalUpscaler_87e18912-5c93-406d-9da8-d9c729acdbea.jpg` | Hazatérés Nova Aureliába | hu |
+| 81 | `generated/jennifer-tyler-detailed/jennifer-tyler-private-hero.jpg` | Hazatérés Nova Aureliába | hu |
+| 82 | `generated/kulugyi-esemenyek/vamportal-1.jpg` | Digitális vámügyintézés a külföldre értékesítő kis műhelyeknek | hu |
+| 83 | `generated/kulugyi-esemenyek/vamportal-2.jpg` | Digitális vámügyintézés a külföldre értékesítő kis műhelyeknek | hu |
+| 84 | `generated/jennifer-tyler-detailed/jennifer-and-tyler-economy-reserve-audit-004.jpg` | Az AUREX aranyfedezetének bemutatása az exportőröknek | hu |
+| 85 | `generated/jennifer-tyler-detailed/jennifer-and-tyler-economy-digital-banking-020.jpg` | Az AUREX aranyfedezetének bemutatása az exportőröknek | hu |
+| 86 | `generated/kulugyi-esemenyek/konzuli-video-1.jpg` | Többnyelvű konzuli videók a karibi kikötők utasainak | hu |
+| 87 | `generated/kulugyi-esemenyek/konzuli-video-2.jpg` | Többnyelvű konzuli videók a karibi kikötők utasainak | hu |
+| 88 | `generated/jennifer-tyler-detailed/jennifer-and-tyler-diplomacy-maritime-cooperation-070.jpg` | Nemzetbiztonsági gyakorlat a hamis kikötői riasztások felismerésére | hu |
+| 89 | `generated/jennifer-tyler-detailed/jennifer-and-tyler-state-provincial-delegations-085.jpg` | Nemzetbiztonsági gyakorlat a hamis kikötői riasztások felismerésére | hu |
+| 90 | `generated/jennifer-tyler-detailed/jennifer-and-tyler-contemporary-state-speaker-reception-077.jpg` | Nyílt forrású hírszerzési jelentés a szenátus előtt | hu |
+| 91 | `generated/jennifer-tyler-detailed/jennifer-and-tyler-economy-harbor-investment-100.jpg` | Nyílt forrású hírszerzési jelentés a szenátus előtt | hu |
+| 92 | `generated/allami-esemenyek/szenatusi-iratmegorzes-1.jpg` | Feloldott minősítésű hírszerzési jelentések a szenátusi irattárban | hu |
+| 93 | `generated/allami-esemenyek/szenatusi-iratmegorzes-2.jpg` | Feloldott minősítésű hírszerzési jelentések a szenátusi irattárban | hu |
+| 94 | `generated/jennifer-tyler-detailed/jennifer-and-tyler-contemporary-diplomacy-maritime-luncheon-066.jpg` | A grönlandi kikötők polgári használata az észak-atlanti tárgyalásokon | hu |
+| 95 | `generated/jennifer-tyler-detailed/jennifer-and-tyler-economy-harbor-investment-100.jpg` | A grönlandi kikötők polgári használata az észak-atlanti tárgyalásokon | hu |
+| 96 | `generated/kulugyi-esemenyek/kabeljelentes-1.jpg` | Az atlanti adatkábelek gazdasági szerepe a nemzetbiztonsági bizottság előtt | hu |
+| 97 | `generated/kulugyi-esemenyek/kabeljelentes-2.jpg` | Az atlanti adatkábelek gazdasági szerepe a nemzetbiztonsági bizottság előtt | hu |
+| 98 | `generated/waikiki-family-new-scenes/004-orchard-harvest-fair-weighing-a-giant-breadfruit.png` | Kenyérgyümölcs a mérlegen | hu |
+| 99 | `generated/waikiki-family-new-scenes/008-school-ceramics-firing-day-outside-a-hillside-kiln.png` | Iskolai kerámiák a domboldali kemencénél | hu |
+| 100 | `generated/waikiki-family-new-scenes/012-children-s-book-fair-inside-a-mobile-library-bus.png` | Gyerekkönyvek a könyvtárbuszon | hu |
+| 101 | `generated/waikiki-family-new-scenes/020-first-night-of-a-shadow-puppet-theatre.png` | Az árnyjáték első estéje | hu |
+| 102 | `generated/jennifer-tyler-detailed/jennifer-tyler-gallery-hero.jpg` | Az árnyjáték első estéje | hu, en |
 
 ## Breakdown by Filename Pattern
 
@@ -218,6 +227,17 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 - `generated/allami-esemenyek/kozvetites-jelnyelven-2.jpg`
 - `generated/allami-esemenyek/szenatusi-iratmegorzes-1.jpg`
 - `generated/allami-esemenyek/szenatusi-iratmegorzes-2.jpg`
+
+### `generated/kulugyi-esemenyek/*` without `-U` (8 files)
+
+- `generated/kulugyi-esemenyek/divatlicenc-1.jpg`
+- `generated/kulugyi-esemenyek/divatlicenc-2.jpg`
+- `generated/kulugyi-esemenyek/vamportal-1.jpg`
+- `generated/kulugyi-esemenyek/vamportal-2.jpg`
+- `generated/kulugyi-esemenyek/konzuli-video-1.jpg`
+- `generated/kulugyi-esemenyek/konzuli-video-2.jpg`
+- `generated/kulugyi-esemenyek/kabeljelentes-1.jpg`
+- `generated/kulugyi-esemenyek/kabeljelentes-2.jpg`
 
 ### `generated/waikiki-family-new-scenes/*` without `-U` (4 files)
 
